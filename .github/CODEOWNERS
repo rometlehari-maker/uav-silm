@@ -1,0 +1,13 @@
+# Every change needs the owner's review before it can reach main
+# (with the "Require review from Code Owners" rule switched on in the
+# repository's ruleset). The flight-critical parts are listed again so the
+# intent is clear even if the first line is ever narrowed.
+*                                   @rometlehari-maker
+
+/onboard/ardupilot/                 @rometlehari-maker
+/onboard/silm_recon/                @rometlehari-maker
+/onboard/planner/                   @rometlehari-maker
+/onboard/pi/                        @rometlehari-maker
+/onboard/groundstation/             @rometlehari-maker
+/.github/                           @rometlehari-maker
+/*.html                             @rometlehari-maker
