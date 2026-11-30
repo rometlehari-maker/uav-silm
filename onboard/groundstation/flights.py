@@ -24,6 +24,8 @@ import re
 import time
 from bisect import bisect_left
 
+from silm_recon import sizes
+
 FLIGHT_RE = re.compile(r"^mission_[0-9A-Za-z_\-]+$")
 FRAME_RE = re.compile(r"^frame_(\d+(?:\.\d+)?)_(\d+)\.jpe?g$", re.I)
 DET_RE = re.compile(r"^det_\d+_\d+\.jpe?g$", re.I)
@@ -122,7 +124,11 @@ def load_flight(library: str, name: str) -> dict:
             pictures.append({
                 "kind": "detection", "img": r.get("jpg"), "seq": r.get("seq"), "n": k,
                 "time": r.get("time"), "label": det.get("label"), "score": det.get("score"),
-                "box": det.get("box_norm"), "lat": lat, "lon": lon, "pos_source": src,
+                "box": det.get("box_norm"), "size_m": det.get("size_m"),
+                "size_fits": ([n.replace("_", " ") for n in sizes.fits(det["size_m"][0])[:3]]
+                              if det.get("size_m") else None),
+                "size_class": sizes.size_class(det["size_m"][0]) if det.get("size_m") else None,
+                "lat": lat, "lon": lon, "pos_source": src,
                 "aircraft_lat": ac.get("lat"), "aircraft_lon": ac.get("lon"),
                 "alt_m": ac.get("rel_alt_m"), "heading_deg": ac.get("yaw_deg"),
                 "mode": ac.get("mode")})
@@ -137,7 +143,7 @@ def load_flight(library: str, name: str) -> dict:
             pictures.append({
                 "kind": "frame", "img": f"frames/{f}", "seq": int(m.group(2)), "n": 0,
                 "time": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(t)), "label": None,
-                "score": None, "box": None,
+                "score": None, "box": None, "size_m": None, "size_fits": None, "size_class": None,
                 "lat": p["lat"] if p else None, "lon": p["lon"] if p else None,
                 "pos_source": ("aircraft (interpolated from the track)" if p and p["interp"]
                                else "aircraft (nearest track point)" if p else "unknown (no track)"),

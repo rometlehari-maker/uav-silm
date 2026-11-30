@@ -83,7 +83,7 @@ def pyinstaller_args() -> list[str]:
               "groundstation.pilink", "groundstation.project", "groundstation.sim",
               "groundstation.training", "groundstation.runtime", "groundstation.fctools",
               "groundstation.vendor.ardupilot_uploader", "groundstation.pisoftware", "groundstation.piinstall", "groundstation.guides", "groundstation.toolsetup", "paramiko", "survey", "silm_recon.mavmission",
-              "silm_recon.config", "pymavlink.mavutil", "pymavlink.mavftp",
+              "silm_recon.config", "silm_recon.sizes", "pymavlink.mavutil", "pymavlink.mavftp",
               "pymavlink.dialects.v20.ardupilotmega", "pymavlink.dialects.v10.ardupilotmega",
               "serial.tools.list_ports") + (("webview.platforms.edgechromium",) if SYSTEM == "windows" else
                                              ("webview.platforms.cocoa",) if SYSTEM == "macos" else ()):

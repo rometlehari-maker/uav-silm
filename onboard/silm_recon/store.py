@@ -141,6 +141,8 @@ class DetectionStore:
                     "box_norm": [round(v, 5) for v in d["box"]],
                     "ground_lat": (d["ground"].lat if d.get("ground") and d["ground"].valid else None),
                     "ground_lon": (d["ground"].lon if d.get("ground") and d["ground"].valid else None),
+                    # real size on the ground, metres (longer side first)
+                    "size_m": ([round(d["size"][0], 2), round(d["size"][1], 2)] if d.get("size") else None),
                 }
                 for d in detections
             ],

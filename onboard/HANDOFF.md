@@ -446,6 +446,21 @@ User's answers to questions asked:
   tests, app build, pages deploy green; release gs-v2.2.2 published 07:37.
   Note: another session also edits index.html styling on main (red accent,
   light blue) - rebase before touching the site.
+- **Animal size from the air (on the branch, not released; 30 Nov).** User's
+  hackathon idea "Night Shift": thermal census + picture navigation (own
+  thermal map from a dusk flight, "teach and repeat") + an AI agent that
+  reports what changed; companion computer to be an NVIDIA Jetson Orin Nano
+  (user: "using the nvidia one"). First piece built: every detection gets
+  its real size on the ground (georef.ground_size: the box's edge midpoints
+  projected to flat ground; length within ~10 % whatever the heading, width
+  overstated for diagonal animals -> later: the warm blob's own outline
+  inside the box), stored as size_m in detections.ndjson; silm_recon/
+  sizes.py: body-length ranges (moose, red/fallow/roe deer, wild boar, wolf,
+  lynx, fox, badger, hare) -> fits(length) and size_class(); Flights tab
+  shows "about 1.2 m long (roe deer / wild boar-sized)" and "Animals this
+  size". tests/test_sizes.py checks against ground_to_pixel. Not done yet:
+  thermal camera, Jetson port, tracking/averaging, picture navigation,
+  flight-summary agent.
 - **2.3.3 merged and released** (PR #20 squash-merged as 4c60b20; release gs-v2.3.3). (User, 18 Nov: "many runs end in the plane doing only takeoff
   and landing, completely skipping waypoints").** Two causes, both in the
   simulator scenarios, not the aircraft's settings:

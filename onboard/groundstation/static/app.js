@@ -634,6 +634,8 @@ function openLightbox(i) {
   else box.style.display = "none";
   const ll = p.lat != null ? `${p.lat.toFixed(7)}, ${p.lon.toFixed(7)}` : "unknown";
   const rows = [["What", p.label ? `${p.label} (${Math.round(p.score * 100)} % sure)` : "ordinary picture"], ["Coordinates", `<span class="coord">${esc(ll)}</span> <button class="btn ghost" id="lb-copy">Copy</button>`],
+    ["Size on the ground", p.size_m ? `about ${p.size_m[0].toFixed(1)} m long (${p.size_class})` : "-"],
+    ["Animals this size", p.size_fits ? (p.size_fits.length ? p.size_fits.join(", ") : "none of the usual ones: check the picture") : "-"],
     ["Position from", p.pos_source], ["Time", (p.time || "").replace("T", " ").replace("Z", " UTC")], ["Aircraft height", p.alt_m != null ? Math.round(p.alt_m) + " m" : "-"],
     ["Aircraft heading", p.heading_deg != null ? Math.round(p.heading_deg) + "°" : "-"], ["File", p.img],
     ["Open in a map", p.lat != null ? `<a href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="https://www.google.com/maps?q=${p.lat},${p.lon}" target="_blank" rel="noopener">Google Maps</a>` : "-"]];

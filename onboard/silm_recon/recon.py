@@ -31,7 +31,7 @@ from .confirm import ConfirmationFilter
 from .detector import ObjectDetector
 from .failsafe import GpsHealthMonitor, OpticalFlowAid
 from .fire import FireDetector
-from .georef import GeoReferencer
+from .georef import GeoReferencer, ground_size
 from .health import HealthMonitor
 from .siyi import SiyiGimbal
 from .status import status_path, write_status
@@ -166,6 +166,15 @@ class Recon:
         pitch = 0.0 if (cam_tilt_deg is not None and self._gimbal_earth) else st.pitch
         return self.geo.project(cx, cy, st.lat, st.lon, st.rel_alt, st.roll, pitch, st.yaw,
                                 cam_tilt_deg=cam_tilt_deg)
+
+    def _size_box(self, box, st, cam_tilt_deg=None):
+        """(length_m, width_m) of the object on the ground, or None."""
+        pitch = 0.0 if (cam_tilt_deg is not None and self._gimbal_earth) else st.pitch
+        try:
+            return ground_size(self.geo, box, st.lat, st.lon, st.rel_alt, st.roll, pitch, st.yaw,
+                               cam_tilt_deg=cam_tilt_deg)
+        except Exception:
+            return None
 
     def camera_tilt(self, now: float | None = None):
         """Camera tilt from the gimbal (90 = straight down), or None to use
@@ -353,7 +362,8 @@ class Recon:
                 if self.targets and d.label not in self.targets:
                     continue
                 events.append({"label": d.label, "score": d.score, "box": d.box,
-                               "ground": self._georef_box(d.box, st, cam_tilt_deg)})
+                               "ground": self._georef_box(d.box, st, cam_tilt_deg),
+                               "size": self._size_box(d.box, st, cam_tilt_deg)})
         for fh in self.fire.detect(frame):
             events.append({"label": fh.label, "score": fh.score, "box": fh.box,
                            "ground": self._georef_box(fh.box, st, cam_tilt_deg)})

@@ -233,3 +233,34 @@ class GeoReferencer:
         dlat = math.degrees(north / _EARTH_R)
         dlon = math.degrees(east / (_EARTH_R * math.cos(math.radians(lat))))
         return GroundPoint(lat + dlat, lon + dlon, slant_range=t, valid=True)
+
+
+def _ne_m(lat0: float, lon0: float, gp: GroundPoint) -> tuple[float, float]:
+    """North/east metres of a ground point from (lat0, lon0)."""
+    n = math.radians(gp.lat - lat0) * _EARTH_R
+    e = math.radians(gp.lon - lon0) * _EARTH_R * math.cos(math.radians(lat0))
+    return n, e
+
+
+def ground_size(geo: GeoReferencer, box, lat: float, lon: float, rel_alt: float, roll: float,
+                pitch: float, yaw: float, cam_tilt_deg: float | None = None):
+    """Real size of a detection box on flat ground: (length_m, width_m), the
+    longer side first, or None when an edge of the box does not reach the
+    ground. Measured across the middle of the box (edge midpoints), so it is
+    the size of the object seen from above, not of the box's diagonal.
+
+    Error: +-1 pixel at the edges of a 13-pixel roe deer is ~15 %; tracking an
+    animal over several frames and averaging brings that down. The box is
+    upright in the picture, so an animal standing diagonally fills more of it:
+    the length stays within ~10 %, the width is overstated (measuring the warm
+    blob's own outline inside the box would fix that)."""
+    x0, y0, x1, y1 = box
+    cx, cy = 0.5 * (x0 + x1), 0.5 * (y0 + y1)
+    pts = [geo.project(u, v, lat, lon, rel_alt, roll, pitch, yaw, cam_tilt_deg=cam_tilt_deg)
+           for u, v in ((x0, cy), (x1, cy), (cx, y0), (cx, y1))]
+    if not all(p.valid for p in pts):
+        return None
+    ne = [_ne_m(lat, lon, p) for p in pts]
+    across = math.dist(ne[0], ne[1])
+    along = math.dist(ne[2], ne[3])
+    return (max(across, along), min(across, along))
