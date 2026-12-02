@@ -42,8 +42,6 @@
       <a href="./">Home</a>
       <a href="buteo.html" class="on" aria-current="page">Buteo</a>
       <a href="monedula.html">Monedula</a>
-      <a href="onboard.html">Autonomy</a>
-      <a href="downloads.html">Software</a>
       <span class="sep" aria-hidden="true"></span>
       <a href="about.html" class="proj">Student project</a>
     </nav>
@@ -64,8 +62,6 @@
     <li><a class="mi" href="monedula.html"><b>Monedula</b><span>Airframe 2: overview, aerodynamics, layout</span></a></li>
     <li><a class="mi sm" href="monedula-aerodynamics.html"><b>Aerodynamics</b><span>SILM Monedula</span></a></li>
     <li><a class="mi sm" href="monedula-layout.html"><b>Layout</b><span>SILM Monedula</span></a></li>
-    <li><a class="mi" href="onboard.html"><b>Autonomy</b><span>Link-free flight and GPS-loss failsafe</span></a></li>
-    <li><a class="mi" href="downloads.html"><b>Software</b><span>Ground Station, free to use</span></a></li>
     <li class="mgrp">Separate section</li>
     <li><a class="mi" href="about.html"><b>Student project</b><span>The school project, team, build and progress</span></a></li>
   </ol>
@@ -111,7 +107,7 @@
     <div class="wrap">
       <div class="divider"><img src="images/logo_icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"><div class="rule"></div><span class="sec">Buteo</span></div>
       <h2 class="rv">Why Buteo</h2>
-      <div class="cards c3 rv"><div><div class="card-k">01</div><div class="card-t">Stays up</div><div class="card-s">A 1.4 m MH32 wing (lift-to-drag about 14 for the full aircraft in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-k">02</div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing. There is no radio-control link at all.</div></div><div><div class="card-k">03</div><div class="card-t">Secure link</div><div class="card-s">A 4G channel inside an encrypted WireGuard tunnel is planned for watching telemetry during a flight.</div></div><div><div class="card-k">04</div><div class="card-t">Fix it in the field</div><div class="card-s">Printed in LW-PLA and PETG. Break a part, print another in a few hours; the nose cone screws off.</div></div><div><div class="card-k">05</div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. Two top hatches give access to the battery and the avionics.</div></div></div>
+      <div class="cards c3 rv"><div><div class="card-k">01</div><div class="card-t">Stays up</div><div class="card-s">A 1.4 m MH32 wing (lift-to-drag about 14 for the full aircraft in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-k">02</div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing. There is no radio-control link at all.</div></div><div><div class="card-k">03</div><div class="card-t">Secure link</div><div class="card-s">An encrypted 4G channel is planned for watching telemetry during a flight.</div></div><div><div class="card-k">04</div><div class="card-t">Fix it in the field</div><div class="card-s">Printed in LW-PLA and PETG. Break a part, print another in a few hours; the nose cone screws off.</div></div><div><div class="card-k">05</div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. Two top hatches give access to the battery and the avionics.</div></div></div>
       <div class="gallery mgal rv"><figure class="wide"><img class="zoom" src="images/perspective.jpg" alt="SILM Buteo perspective CAD render from above" width="1002" height="1403" loading="lazy" decoding="async"><figcaption class="cap-over">CAD render</figcaption></figure><figure><img class="zoom" src="images/buteo_side.webp" alt="SILM Buteo side view" width="1184" height="386" loading="lazy" decoding="async"><figcaption class="cap-over">Side</figcaption></figure><figure><img class="zoom" src="images/buteo_top.webp" alt="SILM Buteo top view" width="707" height="1177" loading="lazy" decoding="async"><figcaption class="cap-over">Top</figcaption></figure><figure><img class="zoom" src="images/buteo_rear.webp" alt="SILM Buteo from behind, showing the pusher propeller" width="1108" height="512" loading="lazy" decoding="async"><figcaption class="cap-over">Pusher propeller</figcaption></figure><figure><img class="zoom" src="images/buteo_low.webp" alt="SILM Buteo from below" width="1080" height="1193" loading="lazy" decoding="async"><figcaption class="cap-over">From below</figcaption></figure></div>
       <p class="note rv">Studio renders of the V6 CAD. The propeller is a stand-in.</p>
     </div>
@@ -139,7 +135,7 @@
           <svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
           <div class="card-t">Autonomy and link</div>
           <div class="hc-hint">Hover or tap</div>
-          <div class="hc-wrap"><div class="hc-panel"><ul><li>ArduPilot autopilot</li><li>Mission route planned on a map, flown as GPS waypoints</li><li>4G LTE and WireGuard failsafe concept</li></ul></div></div>
+          <div class="hc-wrap"><div class="hc-panel"><ul><li>ArduPilot autopilot</li><li>Mission route planned on a map, flown as GPS waypoints</li><li>Encrypted 4G link concept</li></ul></div></div>
         </div>
       </div>
 
@@ -206,7 +202,7 @@
         </div>
         <div class="panel" role="tabpanel">
           <p>An ArduPilot autopilot with GPS, compass and digital airspeed sensing flies the aircraft autonomously along waypoints. We plan each mission on a map in our own planner on a laptop and upload it over USB before launch; the aircraft then launches from a hand throw, flies the whole route and lands itself.</p>
-          <p>There is no radio-control link: nobody flies the aircraft by hand, so takeoff, the mission, the landing and every failsafe are automatic. A 4G LTE module paired with an encrypted WireGuard link on a Raspberry Pi Zero 2W is planned as an optional channel for watching telemetry during a flight.</p>
+          <p>There is no radio-control link: nobody flies the aircraft by hand, so takeoff, the mission, the landing and every failsafe are automatic. An encrypted 4G link is planned as an optional channel for watching telemetry during a flight.</p>
         </div>
         <div class="panel" role="tabpanel">
           <p>The nose cone screws on and off, so the same airframe can carry an ISR sensor payload or be reconfigured without redesigning the fuselage. Swapping the wing set for a cheaper, higher aspect-ratio pair trades cruise performance for lower-cost, lower-tempo missions. Because modules attach at fixed stations, moving the centre of gravity is mostly a matter of choosing which modules are fitted.</p>
@@ -245,8 +241,6 @@
         <a href="./">Home</a>
         <a href="buteo.html">SILM Buteo</a>
         <a href="monedula.html">SILM Monedula</a>
-        <a href="onboard.html">Autonomy</a>
-        <a href="downloads.html">Software</a>
         <div class="ftag" style="margin-top:18px">Student project</div>
         <a href="about.html">About</a>
         <a href="build.html">Build and tests</a>

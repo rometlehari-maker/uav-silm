@@ -41,8 +41,6 @@
       <a href="./">Home</a>
       <a href="buteo.html">Buteo</a>
       <a href="monedula.html" class="on" aria-current="page">Monedula</a>
-      <a href="onboard.html">Autonomy</a>
-      <a href="downloads.html">Software</a>
       <span class="sep" aria-hidden="true"></span>
       <a href="about.html" class="proj">Student project</a>
     </nav>
@@ -63,8 +61,6 @@
     <li><a class="mi on" href="monedula.html"><b>Monedula</b><span>Airframe 2: overview, aerodynamics, layout</span></a></li>
     <li><a class="mi sm" href="monedula-aerodynamics.html"><b>Aerodynamics</b><span>SILM Monedula</span></a></li>
     <li><a class="mi sm" href="monedula-layout.html"><b>Layout</b><span>SILM Monedula</span></a></li>
-    <li><a class="mi" href="onboard.html"><b>Autonomy</b><span>Link-free flight and GPS-loss failsafe</span></a></li>
-    <li><a class="mi" href="downloads.html"><b>Software</b><span>Ground Station, free to use</span></a></li>
     <li class="mgrp">Separate section</li>
     <li><a class="mi" href="about.html"><b>Student project</b><span>The school project, team, build and progress</span></a></li>
   </ol>
@@ -108,7 +104,7 @@
     <div class="wrap">
       <div class="divider"><img src="images/logo_icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"><div class="rule"></div><span class="sec">Monedula</span></div>
       <h2 class="rv">Why Monedula</h2>
-      <div class="cards c3 rv"><div><div class="card-k">01</div><div class="card-t">Stays up</div><div class="card-s">An efficient 1.5 m wing (lift-to-drag about 17 in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-k">02</div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing into the wind.</div></div><div><div class="card-k">03</div><div class="card-t">Secure link</div><div class="card-s">Telemetry over 4G inside an encrypted WireGuard tunnel, plus an ELRS receiver for control in the field.</div></div><div><div class="card-k">04</div><div class="card-t">Fix it in the field</div><div class="card-s">Every part prints on a 220 mm printer. Break one, print another in a few hours; the landing skids screw off.</div></div><div><div class="card-k">05</div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. The wings slide off with both hatches closed.</div></div></div>
+      <div class="cards c3 rv"><div><div class="card-k">01</div><div class="card-t">Stays up</div><div class="card-s">An efficient 1.5 m wing (lift-to-drag about 17 in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-k">02</div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing into the wind.</div></div><div><div class="card-k">03</div><div class="card-t">Secure link</div><div class="card-s">Encrypted 4G telemetry, plus a radio receiver for control in the field.</div></div><div><div class="card-k">04</div><div class="card-t">Fix it in the field</div><div class="card-s">Every part prints on a 220 mm printer. Break one, print another in a few hours; the landing skids screw off.</div></div><div><div class="card-k">05</div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. The wings slide off with both hatches closed.</div></div></div>
       <div class="gallery mgal rv"><figure class="wide"><img class="zoom" src="images/monedula_camera.jpg" alt="Close-up of the Siyi A2 mini gimbal camera under its clear dome in the nose" width="1080" height="1350" loading="lazy" decoding="async"><figcaption class="cap-over">The camera under its clear dome</figcaption></figure><figure><img class="zoom" src="images/monedula_side.webp" alt="SILM Monedula side view" width="1305" height="456" loading="lazy" decoding="async"><figcaption class="cap-over">Side</figcaption></figure><figure><img class="zoom" src="images/monedula_top.webp" alt="SILM Monedula top view" width="779" height="1160" loading="lazy" decoding="async"><figcaption class="cap-over">Top</figcaption></figure><figure><img class="zoom" src="images/monedula_rear.webp" alt="SILM Monedula from behind, showing the pusher propeller" width="1086" height="544" loading="lazy" decoding="async"><figcaption class="cap-over">Pusher propeller</figcaption></figure><figure><img class="zoom" src="images/monedula_exploded.webp" alt="SILM Monedula exploded into its printed parts" width="1099" height="759" loading="lazy" decoding="async"><figcaption class="cap-over">70 printed parts</figcaption></figure></div>
       <p class="note rv">Studio renders of the V11c CAD. The propeller is a stand-in.</p>
     </div>
@@ -119,7 +115,7 @@
       <div class="divider"><img src="images/logo_icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"><div class="rule"></div><span class="sec">Design</span></div>
       <h2 class="rv">What the design is calculated to do</h2>
       <p class="lead rv">Every number here comes from our analysis and hand calculation on the current geometry, not from flight tests. Treat them as design targets.</p>
-      <div class="cards c3 rv"><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><path d="M2 12h4l2-7 4 14 2-7h4l2-4 2 4h2"/></svg><div class="card-t">Performance</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Endurance target: about 100 min</li><li>Cruise L/D: about 17 at 2° for the full aircraft in CFD</li><li>Stall speed: about 10 m/s level</li></ul></div></div></div><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg><div class="card-t">Stability</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Static margin: 13.7% of MAC in CFD</li><li>Negative Cm slope, so statically stable</li><li>Trims at about 15 m/s</li></ul></div></div></div><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg><div class="card-t">Autonomy and link</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>ArduPilot autopilot</li><li>Mission route planned on a map, flown as GPS waypoints</li><li>4G LTE with WireGuard, ELRS for field control</li></ul></div></div></div></div>
+      <div class="cards c3 rv"><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><path d="M2 12h4l2-7 4 14 2-7h4l2-4 2 4h2"/></svg><div class="card-t">Performance</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Endurance target: about 100 min</li><li>Cruise L/D: about 17 at 2° for the full aircraft in CFD</li><li>Stall speed: about 10 m/s level</li></ul></div></div></div><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg><div class="card-t">Stability</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Static margin: 13.7% of MAC in CFD</li><li>Negative Cm slope, so statically stable</li><li>Trims at about 15 m/s</li></ul></div></div></div><div class="hovercard"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg><div class="card-t">Autonomy and link</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>ArduPilot autopilot</li><li>Mission route planned on a map, flown as GPS waypoints</li><li>Encrypted 4G link, radio for field control</li></ul></div></div></div></div>
       <div class="tabs rv" data-tabs>
         <div class="tablist" role="tablist" aria-label="Capability profile"><button class="tab" role="tab">Airframe</button><button class="tab" role="tab">Flight envelope</button><button class="tab" role="tab">Stability and control</button><button class="tab" role="tab">Propulsion</button><button class="tab" role="tab">Autonomy and link</button><button class="tab" role="tab">Modularity</button><button class="tab" role="tab">Analysis</button><span class="tab-ind"></span></div>
         <div class="panel" role="tabpanel">
@@ -140,7 +136,7 @@
         </div>
         <div class="panel" role="tabpanel">
           <p>An ArduPilot autopilot on a Matek H743, with GPS, compass and airspeed sensing, flies the planned route from a hand launch to an automatic landing. A Raspberry Pi 4 runs the onboard recognition.</p>
-          <p>Telemetry goes over 4G (SIM7600E) inside an encrypted WireGuard tunnel. A RadioMaster RP3 ELRS receiver, printed into the F3 wall, gives a radio link for control in the field; missions do not depend on it.</p>
+          <p>Telemetry goes over an encrypted 4G link. A radio receiver gives a link for control in the field; missions do not depend on it.</p>
         </div>
         <div class="panel" role="tabpanel">
           <p>Payloads go on the modular nose, so the same airframe can carry a different sensor without redesigning the fuselage. The wings slide off over the carbon tube with both hatches closed, the landing skids screw off, and every printed part fits a 220 mm printer, so a broken one is replaced rather than repaired.</p>
@@ -177,8 +173,6 @@
         <a href="./">Home</a>
         <a href="buteo.html">SILM Buteo</a>
         <a href="monedula.html">SILM Monedula</a>
-        <a href="onboard.html">Autonomy</a>
-        <a href="downloads.html">Software</a>
         <div class="ftag" style="margin-top:18px">Student project</div>
         <a href="about.html">About</a>
         <a href="build.html">Build and tests</a>

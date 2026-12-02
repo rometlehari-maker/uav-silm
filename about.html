@@ -85,7 +85,7 @@
         <div class="hovercard"><div class="card-k">Physics</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>Aerodynamics: lift and drag in XFLR5 and OpenFOAM, balance, flight dynamics, and the thrust rig's lever-arm mechanics.</p></div></div></div>
         <div class="hovercard"><div class="card-k">Mathematics</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>Centre-of-gravity and static-margin calculations from the 3D model, tail volume sizing, load factors in turns, and the thrust conversion formula.</p></div></div></div>
         <div class="hovercard"><div class="card-k">Materials science</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>Lightweight foaming LW-PLA for skins, PETG for loaded parts, trays and gaskets, carbon-fibre spars, epoxy and carbon-filament rivets.</p></div></div></div>
-        <div class="hovercard"><div class="card-k">IT</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>ArduPilot configuration, map-based mission planning, an encrypted WireGuard link, Python on a Raspberry Pi for the thrust rig, and the 3D viewers on this site.</p></div></div></div>
+        <div class="hovercard"><div class="card-k">IT</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>ArduPilot configuration, map-based mission planning, an encrypted data link, Python on a Raspberry Pi for the thrust rig, and the 3D viewers on this site.</p></div></div></div>
         <div class="hovercard"><div class="card-k">Civics and defence</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>Estonian and European defence capability, and the ethics and regulation of dual-use technology.</p></div></div></div>
         <div class="hovercard"><div class="card-k">Project management</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>A shared task sheet with priorities and owners, budgeting, procurement and a day-by-day plan to the presentation.</p></div></div></div>
       </div>
@@ -238,7 +238,6 @@
           <div class="src-item"><div><h4>"Development of a Hand-Launched Small UAV for Ground Reconnaissance" (ResearchGate)</h4><p><b>What we took</b>: design principles for small hand-launched reconnaissance aircraft, the model for our launch method.</p></div></div>
           <div class="src-item"><div><h4>UAS Components (uascomponents.com)</h4><p><b>What we took</b>: a reference for component types and specifications.</p></div></div>
           <div class="src-item"><div><h4>IRE Journal (irejournals.com)</h4><p><b>What we took</b>: background on UAV applications.</p></div></div>
-          <div class="src-item"><div><h4>Professional encrypted flight-controller literature (AES-256 link systems)</h4><p><b>What we took</b>: the idea of an encrypted failsafe link, which we adapted into a cheaper 4G LTE and WireGuard concept.</p></div></div>
           <div class="src-item"><div><h4>GitHub project "Drone-Based Reconnaissance of Military Assets"</h4><p><b>What we took</b>: a comparison point for software and data handling in a similar open-source project.</p></div></div>
           <div class="src-item"><div><h4>V-tail sizing references: Flite Test forum on tail volume coefficients, FMSG Alling "V-Leitwerke", Charles River RC "Quick V-tail sizing"</h4><p><b>What we took</b>: V-tail area from tail volume coefficients and the 1/cos dihedral correction, which gave our 140 / 90 mm, 35° V-tail.</p></div></div>
           <div class="src-item"><div><h4>XFLR5 documentation and guidelines</h4><p><b>What we took</b>: how to set up VLM analyses without the fuselage body, and how to estimate inertia from surface and point masses.</p></div></div>
@@ -247,10 +246,7 @@
           <div class="src-item"><div><h4>ArduPilot Plane documentation</h4><p><b>What we took</b>: flight-controller setup and waypoint mission planning.</p></div></div>
           <div class="src-item"><div><h4>Vernier godirect and RPLCD Python libraries</h4><p><b>What we took</b>: reading the force sensor and driving the LCD on the thrust rig.</p></div></div>
           <div class="src-item"><div><h4>three.js (MIT licence) <span class="new">new</span></h4><p><b>What we used it for</b>: the interactive 3D viewers on this site, served from our own domain.</p></div></div>
-          <div class="src-item"><div><h4>Google Open Images V6/V7 (CC BY 4.0; photos CC BY 2.0) <span class="new">new</span></h4><p><b>What we used</b>: about 1,800 labelled photos of tractors, cars, trucks and livestock to train our ready-made recognition model. Each photo belongs to its Flickr author.</p></div></div>
-          <div class="src-item"><div><h4>Drone pictures of cattle and sheep, Roboflow Universe <span class="new">new</span></h4><p><b>What we used</b>: "aerial-cattle-detection" by cattle-psyty and "counting-cattle" by arthurmessias (CC BY 4.0), and "aerial-sheep" by riis (Public Domain), to teach our recognition model what livestock look like from above.</p></div></div>
           <div class="src-item"><div><h4>Ultralytics YOLO11 (AGPL-3.0) <span class="new">new</span></h4><p><b>What we used</b>: the YOLO11n network and training tools; our model is fine-tuned from it and shared under the same licence.</p></div></div>
-          <div class="src-item"><div><h4>ArduPilot SITL simulator and LiteRT <span class="new">new</span></h4><p><b>What we used</b>: flying our missions with GPS jamming in simulation, and running the recognition model on the Raspberry Pi.</p></div></div>
           <div class="src-item"><div><h4>Leaflet, OpenStreetMap and Esri World Imagery <span class="new">new</span></h4><p><b>What we used</b>: the maps in our Ground Station program (map data &copy; OpenStreetMap contributors, imagery &copy; Esri and its data providers).</p></div></div>
           <div class="src-item"><div><h4>Claude (Anthropic)</h4><p><b>What we used it for</b>: help organising the website content, writing the page's HTML, CSS and JavaScript including the 3D viewers, setting up and running the OpenFOAM CFD of our V4 airframe, and the centre-of-gravity, fit-check and layout calculations.</p></div></div>
         </div></div></div>
@@ -286,8 +282,6 @@
         <a href="./">Home</a>
         <a href="buteo.html">SILM Buteo</a>
         <a href="monedula.html">SILM Monedula</a>
-        <a href="onboard.html">Autonomy</a>
-        <a href="downloads.html">Software</a>
         <div class="ftag" style="margin-top:18px">Student project</div>
         <a href="about.html">About</a>
         <a href="build.html">Build and tests</a>

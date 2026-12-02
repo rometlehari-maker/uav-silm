@@ -106,8 +106,6 @@
             <div class="row"><div class="what"><h4>The CAD would not mesh directly for CFD</h4><p>Some curved surfaces in the STEP export failed in the first meshing tool.</p></div><div class="fix"><b>What we did</b>Fused the parts and triangulated them another way before snappyHexMesh could use the geometry.</div></div>
             <div class="row"><div class="what"><h4>Parallel CFD runs failed at first</h4><p>Running the solver on two cores clashed with the installed MPI library.</p></div><div class="fix"><b>What we did</b>A library workaround, after which each case ran in parallel to convergence.</div></div>
             <div class="row"><div class="what"><h4>CFD drag disagreed with XFLR5</h4><p>0.0367 against 0.0227 at 3°.</p></div><div class="fix"><b>What we did</b>Traced it to the fuselage and the fully turbulent boundary layer in CFD. We treat the CFD drag as an upper estimate until flight tests.</div></div>
-            <div class="row"><div class="what"><h4>Our first failsafe settings assumed a radio we do not have</h4><p>They were written for a pilot with an ExpressLRS radio who would land by hand. Without one, a radio failsafe would trigger at once, the aircraft would refuse to arm, and a return home would end in circling until the battery ran out. Several parameter names did not exist in ArduPlane at all.</p></div><div class="fix"><b>What we did</b>Wrote a script that checks every parameter against the ArduPlane source, rebuilt the settings for hand launch and automatic landing with no radio, made every failsafe end in that landing, and wrote our own laptop mission planner that always adds the landing.</div></div>
-            <div class="row"><div class="what"><h4>The camera speed estimate had its sign reversed</h4><p>A test against an independent camera model showed forward flight reading as flying backwards. The estimate was switched off by default, so it never reached the autopilot.</p></div><div class="fix"><b>What we did</b>Fixed the signs, added correction for pitch and roll, and now test it on rendered images of the ground.</div></div>
             <div class="row"><div class="what"><h4>The build started late</h4><p>Airframe printing has not started; the print settings for the foaming LW-PLA still need tuning.</p></div><div class="fix"><b>What we did</b>Planned test prints first (LW-PLA from 5 November, PETG from 13 November) and replaced the stage plan with dated tasks. See the <a href="#progress">progress report</a>.</div></div>
             <div class="row"><div class="what"><h4>The second parts order slipped</h4><p>Carbon tube sizes, wire gauge and the arming connector had to come from the CAD first.</p></div><div class="fix"><b>What we did</b>Finished the sizes and set the order for 4 November.</div></div>
           </div>
@@ -314,7 +312,7 @@
           <div class="meta"><span class="tag late">In progress</span><span class="date"><s>20 Oct to 9 Nov</s><b>5 to 30 Nov</b></span></div>
           <h3>Build</h3>
           <div class="hc-hint">Hover or tap for detail</div>
-          <div class="hc-wrap"><div class="hc-panel"><ul><li>LW-PLA settings 5 to 10 Nov, PETG settings 13 to 16 Nov</li><li>Printing the fuselage and wing sections; joining with rivets, bolts and gaskets</li><li>PETG trays for the battery and electronics</li><li>Electronics circuit finished by 30 Nov</li><li>4G and WireGuard link added after the core system works</li></ul></div></div>
+          <div class="hc-wrap"><div class="hc-panel"><ul><li>LW-PLA settings 5 to 10 Nov, PETG settings 13 to 16 Nov</li><li>Printing the fuselage and wing sections; joining with rivets, bolts and gaskets</li><li>PETG trays for the battery and electronics</li><li>Electronics circuit finished by 30 Nov</li><li>Encrypted 4G link added after the core system works</li></ul></div></div>
         </div></div>
         <div class="step rv"><div class="num">04</div><div class="step-body hovercard">
           <div class="meta"><span class="tag next">Ahead</span><span class="date"><s>10 to 27 Nov</s><b>14 Nov to 7 Dec</b></span></div>
@@ -360,8 +358,6 @@
         <a href="./">Home</a>
         <a href="buteo.html">SILM Buteo</a>
         <a href="monedula.html">SILM Monedula</a>
-        <a href="onboard.html">Autonomy</a>
-        <a href="downloads.html">Software</a>
         <div class="ftag" style="margin-top:18px">Student project</div>
         <a href="about.html">About</a>
         <a href="build.html">Build and tests</a>
