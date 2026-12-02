@@ -1,9 +1,0 @@
-# SILM Ground Station (laptop: Windows, macOS or Linux, Python 3.9+).
-# The launchers ("Start Ground Station.bat", start_ground_station.sh) install
-# these automatically the first time.
-PyYAML>=5.4
-pymavlink>=2.4.40        # flight controller over USB, incl. MAVFTP for the script
-pyserial>=3.5            # finds the USB ports
-paramiko>=3.0            # installs the aircraft computer over SSH (Tools tab / setup)
-matplotlib>=3.5          # simulator result picture (only from the source; the app shows the live map)
-certifi>=2024.2          # trusted certificates for downloading the simulator inside the app
