@@ -685,3 +685,9 @@ nav.crumbs a.proj { border: 0; padding: 6px 0; border-radius: 0; }
 .hc-wrap { grid-template-rows: 1fr !important; opacity: 1 !important; }
 .hc-panel { margin-top: 8px !important; }
 .hovercard .card-k { font-size: 15px; font-weight: 640; }
+
+/* photos of the real airframe */
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+.photos figure { margin: 0; background: #f2ede7; border-radius: 6px; overflow: hidden; display: flex; align-items: center; }
+.photos img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+@media (max-width: 760px) { .photos { grid-template-columns: 1fr; } }
