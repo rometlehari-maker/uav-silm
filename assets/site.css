@@ -704,3 +704,13 @@ body::before { width: clamp(140px, 16vw, 260px);
 body::after { width: 2px; margin-left: calc(clamp(140px, 16vw, 260px) + 22px);
   background: color-mix(in srgb, var(--signal) 70%, transparent); }
 @media (max-width: 760px) { body::before, body::after { left: 52vw; } }
+
+/* horizontal band under the top bar (and the sub-tabs where a page has them) */
+:root { --tabs: 0px; }
+:root:has(.subtabs.sticky) { --tabs: 57px; }
+html::before, html::after { content: ""; position: fixed; left: 0; right: 0; z-index: -1; pointer-events: none; }
+html::before { top: calc(var(--hdr) + var(--tabs) + 1px + env(safe-area-inset-top, 0px)); height: 44px;
+  background: color-mix(in srgb, var(--cyan) 9%, transparent); }
+html::after { top: calc(var(--hdr) + var(--tabs) + 1px + env(safe-area-inset-top, 0px) + 44px + 14px); height: 2px;
+  background: color-mix(in srgb, var(--signal) 70%, transparent); }
+html { background: var(--bg); }
