@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="assets/silm3d.js">
-<link rel="stylesheet" href="assets/site.css?v=20261122c">
+<link rel="stylesheet" href="assets/site.css?v=20261208">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -72,16 +72,15 @@
   <a href="#design" tabindex="-1"><span>Design</span><i></i></a>
 </nav>
 <main id="main">
-<div class="subtabs sticky"><div class="wrap"><span class="st-k">SILM Buteo</span>
+<div class="subtabs sticky"><div class="wrap">
     <nav aria-label="SILM Buteo"><a href="buteo.html" class="on" aria-current="page">Overview</a><a href="buteo-aerodynamics.html">Aerodynamics</a><a href="buteo-layout.html">Layout</a></nav><a class="st-x" href="monedula.html">SILM Monedula <svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
 
   <section class="banner mbanner" aria-label="SILM Buteo">
     <div class="grid" aria-hidden="true"></div>
     <div class="wrap">
       <div class="mhead">
-        <div class="kicker">Airframe 1 · V6 · in development, not yet flown</div>
         <h1>SILM <span class="r">Buteo</span></h1>
-        <p class="lede">A hand-launched, 3D-printed fixed-wing UAV for long-endurance observation, built to be cheap to make, easy to repair and quick to reconfigure. Buteo is the Latin name of the buzzard.</p>
+        <p class="lede">A hand-launched, 3D-printed fixed-wing UAV for long-endurance observation, built to be cheap to make, easy to repair and quick to reconfigure. Buteo is the Latin name of the buzzard. Version V6, in development and not yet flown.</p>
       </div>
       <div class="v3d v3d-hero rv" data-v3d="airframe" role="group" aria-label="Interactive 3D model of SILM Buteo. Drag to rotate; use Take it apart to see the modules.">
         <img class="v3d-fallback" src="images/render_top.jpg" alt="UAV SILM fixed-wing UAV, top view CAD render showing the 1.4 m tapered wing and V-tail" width="1600" height="745">
@@ -105,9 +104,8 @@
 
   <section class="s" id="why">
     <div class="wrap">
-      <div class="divider"><img src="images/logo_icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"><div class="rule"></div><span class="sec">Buteo</span></div>
       <h2 class="rv">Why Buteo</h2>
-      <div class="cards c3 rv"><div><div class="card-k">01</div><div class="card-t">Stays up</div><div class="card-s">A 1.4 m MH32 wing (lift-to-drag about 14 for the full aircraft in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-k">02</div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing. There is no radio-control link at all.</div></div><div><div class="card-k">03</div><div class="card-t">Secure link</div><div class="card-s">An encrypted 4G channel is planned for watching telemetry during a flight.</div></div><div><div class="card-k">04</div><div class="card-t">Fix it in the field</div><div class="card-s">Printed in LW-PLA and PETG. Break a part, print another in a few hours; the nose cone screws off.</div></div><div><div class="card-k">05</div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. Two top hatches give access to the battery and the avionics.</div></div></div>
+      <div class="cards c3 rv"><div><div class="card-t">Stays up</div><div class="card-s">A 1.4 m MH32 wing (lift-to-drag about 14 for the full aircraft in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing. There is no radio-control link at all.</div></div><div><div class="card-t">Secure link</div><div class="card-s">An encrypted 4G channel is planned for watching telemetry during a flight.</div></div><div><div class="card-t">Fix it in the field</div><div class="card-s">Printed in LW-PLA and PETG. Break a part, print another in a few hours; the nose cone screws off.</div></div><div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. Two top hatches give access to the battery and the avionics.</div></div></div>
       <div class="gallery mgal rv"><figure class="wide"><img class="zoom" src="images/perspective.jpg" alt="SILM Buteo perspective CAD render from above" width="1002" height="1403" loading="lazy" decoding="async"><figcaption class="cap-over">CAD render</figcaption></figure><figure><img class="zoom" src="images/buteo_side.webp" alt="SILM Buteo side view" width="1184" height="386" loading="lazy" decoding="async"><figcaption class="cap-over">Side</figcaption></figure><figure><img class="zoom" src="images/buteo_top.webp" alt="SILM Buteo top view" width="707" height="1177" loading="lazy" decoding="async"><figcaption class="cap-over">Top</figcaption></figure><figure><img class="zoom" src="images/buteo_rear.webp" alt="SILM Buteo from behind, showing the pusher propeller" width="1108" height="512" loading="lazy" decoding="async"><figcaption class="cap-over">Pusher propeller</figcaption></figure><figure><img class="zoom" src="images/buteo_low.webp" alt="SILM Buteo from below" width="1080" height="1193" loading="lazy" decoding="async"><figcaption class="cap-over">From below</figcaption></figure></div>
       <p class="note rv">Studio renders of the V6 CAD. The propeller is a stand-in.</p>
     </div>
@@ -115,7 +113,6 @@
 
   <section class="s" id="design">
     <div class="wrap">
-      <div class="divider"><img src="images/logo_icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"><div class="rule"></div><span class="sec">Design</span></div>
       <h2 class="rv">What the design is calculated to do</h2>
       <p class="lead rv">Every number here comes from our analysis and hand calculation on the current geometry, not from flight tests. Treat them as design targets.</p>
       <div class="cards c3 rv">
