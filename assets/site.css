@@ -694,3 +694,13 @@ nav.crumbs a.proj { border: 0; padding: 6px 0; border-radius: 0; }
 .pw-img.pw-photo { background: #f2ede7; padding: 0; }
 .pw-img.pw-photo { overflow: hidden; }
 .pw-img.pw-photo img { left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* diagonal background band with a thin red stripe beside it */
+body { background: transparent; }
+body::before, body::after { content: ""; position: fixed; z-index: -1; pointer-events: none;
+  top: -60vh; height: 220vh; left: 62vw; transform: rotate(28deg); transform-origin: 50% 50%; }
+body::before { width: clamp(140px, 16vw, 260px);
+  background: color-mix(in srgb, var(--cyan) 9%, transparent); }
+body::after { width: 2px; margin-left: calc(clamp(140px, 16vw, 260px) + 22px);
+  background: color-mix(in srgb, var(--signal) 70%, transparent); }
+@media (max-width: 760px) { body::before, body::after { left: 52vw; } }
