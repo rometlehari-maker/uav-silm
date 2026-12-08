@@ -90,10 +90,14 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="assets/site.css?v=20261208i">
+<link rel="stylesheet" href="assets/site.css?v=20261208k">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "UAV SILM | Hand-launched fixed-wing ISR UAVs: SILM Buteo and SILM Monedula", "url": "https://www.uavsilm.eu/", "description": "UAV SILM (Strategic Intelligence and Land Monitoring): two hand-launched, 3D-printed fixed-wing UAVs, SILM Buteo and SILM Monedula, developed as a student STEAM project at Gustav Adolfi Gümnaasium, Tallinn, Estonia.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "url": "https://www.uavsilm.eu/images/og-uav-silm.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_photo_card.webp", "url": "https://www.uavsilm.eu/images/buteo_photo_card.webp", "caption": "The printed SILM Buteo V6 airframe"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_window.webp", "url": "https://www.uavsilm.eu/images/monedula_window.webp", "caption": "SILM Monedula, studio render"}]}, {"@context": "https://schema.org", "@type": "Organization", "name": "UAV SILM", "url": "https://www.uavsilm.eu/", "logo": "https://www.uavsilm.eu/images/logo_big.jpg", "image": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "description": "Student STEAM project at Gustav Adolfi Gümnaasium, Tallinn: hand-launched, 3D-printed fixed-wing UAVs."}]</script>
 </head>
-<body>
+<body class="home-hero">
+<div class="preload" aria-hidden="true"><div class="pl-in">
+  <svg viewBox="0 0 512 512"><path class="pl-fill" d="M40 203 L180 130 L318 56 L410 100 L456 200 L400 320 L340 440 L372 512 L270 512 L318 410 L365 300 L374 266 L250 214 L160 190 Z M132 294 L252 250 L322 262 L232 284 Z"/><path class="pl-bird" d="M40 203 L180 130 L318 56 L410 100 L456 200 L400 320 L340 440 L372 512 L270 512 L318 410 L365 300 L374 266 L250 214 L160 190 Z M132 294 L252 250 L322 262 L232 284 Z"/><circle class="pl-eye" cx="200" cy="216" r="30"/></svg>
+  <div class="pl-bar"><i></i></div>
+</div></div>
 <a class="skip" href="#main">Skip to content</a>
 <div id="scrollbar" aria-hidden="true"></div>
 
@@ -131,28 +135,24 @@
 
 <main id="main">
 
-  <section class="banner hero-video" aria-label="UAV SILM">
-    <video class="hv" autoplay muted loop playsinline preload="metadata" poster="images/hero_monedula_poster.jpg" aria-hidden="true">
-      <source src="video/monedula_showcase_720.mp4" type="video/mp4" media="(max-width: 900px)">
-      <source src="video/monedula_showcase_1080.mp4" type="video/mp4">
-    </video>
-    <div class="hv-shade" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="banner-inner">
-        <div>
-          <h1>UAV <span class="r">SILM</span></h1>
-          <div class="acro"><b>S</b>trategic <b>I</b>ntelligence and <b>L</b>and <b>M</b>onitoring</div>
-          <p class="lede">Hand-launched, 3D-printed fixed-wing UAVs for long-endurance observation. Cheap to make, easy to repair, quick to reconfigure, and no runway or launch equipment needed.</p>
-          <div class="cta">
-            <a class="btn primary" href="#aircraft">See the aircraft <svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="btn ghost" href="about.html">The student project</a>
-          </div>
+  <section class="hero" aria-label="UAV SILM">
+    <div class="hero-frame">
+      <video class="hv" muted loop playsinline preload="auto" poster="images/hero_monedula_poster.jpg" aria-hidden="true">
+        <source src="video/monedula_showcase_720.mp4" type="video/mp4" media="(max-width: 900px)">
+        <source src="video/monedula_showcase_1080.mp4" type="video/mp4">
+      </video>
+      <div class="hv-shade" aria-hidden="true"></div>
+      <div class="hv-line" aria-hidden="true"></div>
+      <div class="hero-side fade d1">
+        <p><b>Strategic Intelligence and Land Monitoring.</b> Hand-launched, 3D-printed fixed-wing UAVs for long-endurance observation. Cheap to make, easy to repair, no runway needed.</p>
+      </div>
+      <div class="hero-bottom">
+        <h1><span class="ln"><span>Light enough to throw.</span></span><span class="ln"><span>Built to watch.</span></span></h1>
+        <div class="hero-cta fade d3">
+          <a class="btn-w" href="#aircraft">See the aircraft <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="hv-toggle" type="button" aria-label="Pause the background video">Pause video</button>
         </div>
       </div>
-    </div>
-    <div class="hv-foot wrap">
-      <span class="hv-cap">SILM Monedula, render</span>
-      <button class="hv-toggle" type="button" aria-label="Pause the background video">Pause</button>
     </div>
   </section>
 
@@ -289,12 +289,27 @@
 
 <script src="assets/site.js?v=20261122c"></script>
 <script>
-(function(){var v=document.querySelector('.hero-video .hv'),b=document.querySelector('.hv-toggle');if(!v||!b)return;
-var rm=window.matchMedia('(prefers-reduced-motion: reduce)');
-function set(p){if(p){v.pause();b.textContent='Play';b.setAttribute('aria-label','Play the background video');}else{var q=v.play();if(q&&q.catch)q.catch(function(){});b.textContent='Pause';b.setAttribute('aria-label','Pause the background video');}}
-if(rm.matches){v.removeAttribute('autoplay');set(true);}
-b.addEventListener('click',function(){set(!v.paused);});
-if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(b.textContent==='Pause'){e[0].isIntersecting?v.play().catch(function(){}):v.pause();}}).observe(v);}
+(function(){
+  var hero=document.querySelector('.hero'), v=hero&&hero.querySelector('.hv'), pre=document.querySelector('.preload'),
+      bar=pre&&pre.querySelector('.pl-bar i'), tog=hero&&hero.querySelector('.hv-toggle'),
+      rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, t0=Date.now(), shown=false, userPaused=rm;
+  function prog(p){ if(bar) bar.style.transform='scaleX('+Math.min(1,p)+')'; }
+  function reveal(){ if(shown) return; shown=true; prog(1);
+    var wait=Math.max(0,(rm?0:1900)-(Date.now()-t0));
+    setTimeout(function(){ if(pre) pre.classList.add('done'); setTimeout(function(){ hero&&hero.classList.add('ready'); }, rm?0:350);
+      if(v&&!userPaused){ var q=v.play(); q&&q.catch&&q.catch(function(){}); } }, wait); }
+  if(!v){ reveal(); return; }
+  v.muted=true; v.volume=0;
+  var tick=setInterval(function(){ try{ if(v.buffered.length&&v.duration) prog(v.buffered.end(0)/Math.min(v.duration,8)); }catch(e){} },120);
+  v.addEventListener('canplaythrough',function(){ clearInterval(tick); reveal(); },{once:true});
+  v.addEventListener('loadeddata',function(){ if(v.readyState>=3){ clearInterval(tick); reveal(); } });
+  setTimeout(function(){ clearInterval(tick); reveal(); }, 4500);
+  if(rm){ v.removeAttribute('autoplay'); }
+  function setPaused(p){ userPaused=p; if(p){ v.pause(); tog.textContent='Play video'; tog.setAttribute('aria-label','Play the background video'); }
+    else { var q=v.play(); q&&q.catch&&q.catch(function(){}); tog.textContent='Pause video'; tog.setAttribute('aria-label','Pause the background video'); } }
+  if(rm&&tog){ tog.textContent='Play video'; }
+  tog&&tog.addEventListener('click',function(){ setPaused(!v.paused); });
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(e){ if(userPaused||!shown) return; e[0].isIntersecting? v.play().catch(function(){}) : v.pause(); }).observe(v); }
 })();
 </script>
 </body>
