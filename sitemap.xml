@@ -94,4 +94,13 @@
     <loc>https://www.uavsilm.eu/progress.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
+  <url>
+    <loc>https://www.uavsilm.eu/results.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://www.uavsilm.eu/images/build_buteo_finished_angle.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/build_buteo_finished_top.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/build_buteo_raw_print.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/build_nose_section_print.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.uavsilm.eu/images/build_wing_panels_filler.webp</image:loc></image:image>
+  </url>
 </urlset>

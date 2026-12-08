@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Final report and evidence | UAV SILM student project</title>
+<meta name="description" content="UAV SILM final report: how the project went, the printed SILM Buteo airframe, our calculations and graphs.">
+<meta name="author" content="Romet Salvador Lehari, Ludvig Janisk, Karl-Robin Koppel">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#3a494d">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://www.uavsilm.eu/results.html">
+<meta property="og:url" content="https://www.uavsilm.eu/results.html">
+<meta property="og:image" content="https://www.uavsilm.eu/images/og-buteo-photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The printed SILM Buteo V6 airframe">
+<meta name="twitter:image" content="https://www.uavsilm.eu/images/og-buteo-photo.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UAV SILM">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Final report and evidence | UAV SILM">
+<meta property="og:description" content="How the project went, the printed airframe, our calculations and graphs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Final report and evidence | UAV SILM">
+<meta name="twitter:description" content="How the project went, the printed airframe, our calculations and graphs.">
+<link rel="icon" type="image/svg+xml" href="images/logo_icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=20261208h">
+<script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Final report and evidence | UAV SILM student project", "url": "https://www.uavsilm.eu/results.html", "description": "UAV SILM final report: how the project went, the printed SILM Buteo airframe, our calculations and graphs.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-buteo-photo.jpg", "url": "https://www.uavsilm.eu/images/og-buteo-photo.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/build_buteo_finished_angle.webp", "url": "https://www.uavsilm.eu/images/build_buteo_finished_angle.webp", "caption": "The finished SILM Buteo V6, primed grey and fully assembled."}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/build_buteo_finished_top.webp", "url": "https://www.uavsilm.eu/images/build_buteo_finished_top.webp", "caption": "Top view: wing panels on the carbon spar, both hatches, V-tail."}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/build_buteo_raw_print.webp", "url": "https://www.uavsilm.eu/images/build_buteo_raw_print.webp", "caption": "The airframe straight off the printer, before filling and priming."}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/build_nose_section_print.webp", "url": "https://www.uavsilm.eu/images/build_nose_section_print.webp", "caption": "A fuselage section with its nose cone, still with the print brim."}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/build_wing_panels_filler.webp", "url": "https://www.uavsilm.eu/images/build_wing_panels_filler.webp", "caption": "Wing panels with filler on the joints and pinholes, before sanding."}]}]</script>
+</head>
+<body class="proj">
+<a class="skip" href="#main">Skip to content</a>
+<div id="scrollbar" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="topbar">
+    <a class="brand" href="about.html"><img src="images/logo_icon.svg" alt="UAV SILM logo" width="34" height="34"><span>UAV SILM</span><em class="brand-tag">Student project</em></a>
+    <nav class="crumbs" aria-label="Student project">
+      <a href="about.html">About</a>
+      <a href="about.html#team">Team</a>
+      <a href="build.html">Build and tests</a>
+      <a href="progress.html">Progress</a>
+      <a href="results.html" class="on" aria-current="page">Final report</a>
+      <a href="progress.html#log">Design log</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="./" class="back">The aircraft <svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span><span class="cur" aria-hidden="true">Final report</span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Student project pages" inert>
+  <div class="menu-head">
+    <a class="brand" href="about.html"><img src="images/logo_icon.svg" alt="" width="34" height="34"><span>UAV SILM</span><em class="brand-tag">Student project</em></a>
+    <button class="menu-btn" type="button" data-close style="display:inline-flex">Close</button>
+  </div>
+  <ol>
+    <li><a class="mi" href="about.html"><b>About</b><span>The school project and its subjects</span></a></li>
+    <li><a class="mi" href="about.html#team"><b>Team</b><span>Who does what</span></a></li>
+    <li><a class="mi" href="build.html"><b>Build and tests</b><span>Thrust rig, electronics and test plan</span></a></li>
+    <li><a class="mi" href="progress.html"><b>Progress</b><span>Lessons, interim report and timeline</span></a></li>
+    <li><a class="mi on" href="results.html"><b>Final report</b><span>How it went, photos, calculations and graphs</span></a></li>
+    <li><a class="mi" href="progress.html#log"><b>Design log</b><span>Every design change, with dates</span></a></li>
+    <li class="mgrp">Separate section</li>
+    <li><a class="mi" href="./"><b>The aircraft</b><span>SILM Buteo and SILM Monedula</span></a></li>
+  </ol>
+</div>
+
+<nav class="rail" aria-hidden="true" data-nav>
+  <a href="#outcome" tabindex="-1"><span>Outcome</span><i></i></a>
+  <a href="#howitwent" tabindex="-1"><span>How it went</span><i></i></a>
+  <a href="#photos" tabindex="-1"><span>Build photos</span><i></i></a>
+  <a href="#calcs" tabindex="-1"><span>Calculations</span><i></i></a>
+  <a href="#graphs" tabindex="-1"><span>Graphs</span><i></i></a>
+</nav>
+<main id="main">
+<div class="pband"><div class="wrap"><div class="pband-t">Student project</div><p>Final report for the presentation on 8 December 2026, with the evidence behind it.</p></div></div>
+
+  <section class="s" id="outcome">
+    <div class="wrap">
+      <h2 class="rv">Final report</h2>
+      <p class="lead rv">SILM Buteo is printed and assembled. We have not flown it yet, because none of us holds the drone pilot certificate needed to fly it legally. Here is how we got here, what went wrong and how we dealt with it.</p>
+      <div class="statgrid rv">
+        <div><div class="v">Built</div><div class="k">SILM Buteo V6, printed and assembled</div></div>
+        <div><div class="v">2 to 3 weeks</div><div class="k">to print the whole airframe</div></div>
+        <div><div class="v">0 flights</div><div class="k">no pilot certificates yet</div></div>
+        <div><div class="v">3</div><div class="k">students, three areas of work</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="howitwent">
+    <div class="wrap">
+      <h2 class="rv">How the project went</h2>
+      <div class="report rv">
+        <div class="rblock"><h3>What went well</h3><ul>
+          <li>The analysis caught problems while they were cheap to fix. Building the mass model from the CAD showed that our first layout would be unstable (CG at 411 mm, behind the neutral point). Moving the wing 20 mm aft fixed it without adding ballast.</li>
+          <li>Two separate tools, XFLR5 and OpenFOAM, agreed on lift within 5 %, so we trust the lift numbers.</li>
+          <li>All eight primary components had arrived by 20 October, and we built our own thrust test rig instead of relying on manufacturer data.</li>
+          <li>The airframe is finished: fuselage sections, nose cone, wing panels on the carbon spar, V-tail and both top hatches.</li>
+        </ul></div>
+        <div class="rblock"><h3>What was difficult</h3><ul>
+          <li><b>Printing took 2 to 3 weeks</b> for the whole aircraft, longer than we planned, and most of our problems came from it.</li>
+          <li><b>Pinholes.</b> Several print settings were not right yet, and the foaming LW-PLA came out with small holes in the surface.</li>
+          <li><b>Layer adhesion.</b> In some parts the layers did not bond well.</li>
+          <li><b>Accuracy.</b> Some prints came out slightly off size, so parts fitted poorly. The clearest case was the hole for the aileron's carbon spar: it was modelled with the right tolerance but still printed too small.</li>
+          <li><b>No test flight.</b> The aircraft weighs about 1.7 kg, and none of us holds the drone pilot certificate needed to fly it legally yet.</li>
+          <li>Earlier, in design: an unstable first balance, components that did not fit the round fuselage, and CAD that would not mesh for CFD. See <a href="progress.html#learnt">Lessons</a>.</li>
+        </ul></div>
+        <div class="rblock"><h3>How we solved the problems</h3><ul>
+          <li><b>Surface:</b> we filled the joints and pinholes and primed the whole airframe, then sanded it smooth (the photos below show the filler before sanding).</li>
+          <li><b>Off-size holes:</b> the spar hole that printed too small was opened up by hand so the carbon spar fits.</li>
+          <li><b>Layer adhesion:</b> parts where the layers had separated were reprinted with adjusted settings.</li>
+          <li><b>Next time:</b> print a short test piece of every critical hole and joint first, measure it, and correct the CAD for how much our printer shrinks the part.</li>
+          <li><b>Flying:</b> the first flight moves to after the presentation, once we have the certificates.</li>
+          <li><b>Design problems:</b> solved with analysis before printing: the mass model from CAD, moving the wing, cross-section fit checks and re-meshing the CAD for CFD.</li>
+        </ul></div>
+        <div class="rblock"><h3>Keeping to the schedule</h3><ul>
+          <li>Design and analysis kept to plan. The primary parts arrived on time; the second order slipped to 4 November because the tube sizes, wire gauge and connectors had to come from the CAD first.</li>
+          <li>The build was already about two weeks behind at the second interim report. Test prints started in November, and printing the airframe then took 2 to 3 weeks.</li>
+          <li>We finished the airframe for the presentation. The ground tests and the first hand-launch, which we had planned as a stretch goal before 8 December, did not happen.</li>
+          <li>The full plan, with every change, is in the <a href="progress.html#timeline">timeline</a>.</li>
+        </ul></div>
+        <div class="rblock"><h3>Teamwork</h3><ul>
+          <li>We split the work by area: Romet on project management, analysis, balance and the thrust rig; Ludvig on 3D modelling; Karl-Robin on electronics. A shared task sheet tracked owners and priorities.</li>
+          <li>Working in parallel was fast, but the areas depended on each other. The balance needed masses from the CAD, and the parts order needed sizes from the CAD. Those hand-offs are where we lost time.</li>
+          <li>Next time we would agree the dependencies at the start, so whoever is waiting knows when the input is coming.</li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="photos">
+    <div class="wrap">
+      <h2 class="rv">Build photos</h2>
+      <p class="lead rv">From raw prints to the finished airframe.</p>
+      <div class="pgrid rv"><figure><img class="zoom" src="images/build_buteo_finished_angle.webp" alt="The finished SILM Buteo V6, primed grey and fully assembled." width="1428" height="1072" loading="lazy" decoding="async"><figcaption>The finished SILM Buteo V6, primed grey and fully assembled.</figcaption></figure><figure><img class="zoom" src="images/build_buteo_finished_top.webp" alt="Top view: wing panels on the carbon spar, both hatches, V-tail." width="1428" height="1072" loading="lazy" decoding="async"><figcaption>Top view: wing panels on the carbon spar, both hatches, V-tail.</figcaption></figure><figure><img class="zoom" src="images/build_buteo_raw_print.webp" alt="The airframe straight off the printer, before filling and priming." width="900" height="1600" loading="lazy" decoding="async"><figcaption>The airframe straight off the printer, before filling and priming.</figcaption></figure><figure><img class="zoom" src="images/build_nose_section_print.webp" alt="A fuselage section with its nose cone, still with the print brim." width="900" height="1600" loading="lazy" decoding="async"><figcaption>A fuselage section with its nose cone, still with the print brim.</figcaption></figure><figure><img class="zoom" src="images/build_wing_panels_filler.webp" alt="Wing panels with filler on the joints and pinholes, before sanding." width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Wing panels with filler on the joints and pinholes, before sanding.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section class="s" id="calcs">
+    <div class="wrap">
+      <h2 class="rv">Calculations</h2>
+      <p class="lead rv">The main formulas behind the design, with our numbers. Sea level: ρ = 1.225 kg/m³, μ = 1.81·10⁻⁵ Pa·s, g = 9.807 m/s².</p>
+      <div class="calcs rv"><div class="calc"><h4>Weight</h4><div class="eq">W = m·g</div><div class="sub">1.73 kg × 9.807 m/s²</div><div class="res">W ≈ 17.0 N</div><p>All-up mass from the current balance sheet.</p></div><div class="calc"><h4>Wing loading</h4><div class="eq">W/S = m / S</div><div class="sub">1730 g / 26.3 dm²</div><div class="res">≈ 66 g/dm²</div><p>S = 0.263 m² is the reference wing area used in CFD.</p></div><div class="calc"><h4>Trim speed from the lift equation</h4><div class="eq">L = ½·ρ·V²·S·C<sub>L</sub> ⇒ V = √(2W / (ρ·S·C<sub>L</sub>))</div><div class="sub">√(2 × 17.0 / (1.225 × 0.263 × 0.26))</div><div class="res">V ≈ 20.1 m/s</div><p>In level flight lift equals weight. C<sub>L</sub> ≈ 0.26 at the fit-checked balance.</p></div><div class="calc"><h4>Reynolds number</h4><div class="eq">Re = ρ·V·c / μ</div><div class="sub">1.225 × 20 × 0.195 / 1.81·10⁻⁵</div><div class="res">Re ≈ 2.6·10⁵</div><p>c is the mean aerodynamic chord (195 mm). This is the flow regime we set the airfoil polars and CFD for.</p></div><div class="calc"><h4>Centre of gravity</h4><div class="eq">x<sub>CG</sub> = Σ(mᵢ·xᵢ) / Σmᵢ</div><div class="sub">16 components and airframe parts, 1575 g in total</div><div class="res">x<sub>CG</sub> = 342.7 mm</div><p>Masses from the CAD volumes and data sheets; x measured from the nose.</p></div><div class="calc"><h4>Static margin</h4><div class="eq">SM = (x<sub>NP</sub> − x<sub>CG</sub>) / MAC</div><div class="sub">(381.8 − 342.7) / 195</div><div class="res">SM ≈ 20 %</div><p>The neutral point x<sub>NP</sub> comes from the OpenFOAM pitching moments at 0° and 3°. Positive means stable.</p></div><div class="calc"><h4>Drag at cruise</h4><div class="eq">D = W / (L/D)</div><div class="sub">17.0 N / 9.3</div><div class="res">D ≈ 1.8 N (≈ 186 g)</div><p>L/D ≈ 9.3 at trim from CFD. CFD drag is an upper estimate (fully turbulent, see the aerodynamics page).</p></div><div class="calc"><h4>Power to fly</h4><div class="eq">P = D·V</div><div class="sub">1.8 N × 20.1 m/s</div><div class="res">P ≈ 37 W</div><p>Aerodynamic power. The battery has to supply more because the motor, ESC and propeller lose energy.</p></div><div class="calc"><h4>Endurance estimate</h4><div class="eq">t = E<sub>usable</sub> / (P/η + P<sub>avionics</sub>)</div><div class="sub">82.9 Wh / (37 W / 0.5 + 6 W) at 20 m/s; 82.9 Wh / (20 W / 0.5 + 6 W) at 15.5 m/s</div><div class="res">t ≈ 63 min at 20 m/s, ≈ 110 min at 15.5 m/s</div><p>E<sub>usable</sub> = 80 % of 14.8 V × 7 Ah. Assumed: 50 % overall propulsion efficiency, 6 W for the avionics. This shows the 100 min target needs a slow cruise.</p></div><div class="calc"><h4>Thrust from the test rig</h4><div class="eq">T = ((F − F<sub>arm</sub>) / R − m·g) · 1000 / g</div><div class="sub">measured line force F, lever ratio R = L<sub>motor</sub> / L<sub>line</sub></div><div class="res">T in grams</div><p>Our own rig; see <a href="build.html">Build and tests</a>.</p></div></div>
+    </div>
+  </section>
+
+  <section class="s" id="graphs">
+    <div class="wrap">
+      <h2 class="rv">Graphs</h2>
+      <p class="lead rv">Results from our CFD runs and balance calculations. The full CFD images and the 3D balance model are on the <a href="buteo-aerodynamics.html">aerodynamics</a> and <a href="buteo-layout.html">layout</a> pages.</p>
+      <div class="charts rv"><figure class="chartfig"><figcaption>Lift coefficient vs angle of attack</figcaption><div class=legend><span><i style="background:#a1e6f3"></i>OpenFOAM (whole aircraft)</span><span><i style="background:#ff3d3d"></i>XFLR5 (wing and tail)</span></div><svg viewBox="0 0 520 320" role="img" aria-label="Lift coefficient vs angle of attack" class="chart"><line x1="58" x2="500" y1="272.0" y2="272.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="276.0" text-anchor="end" fill="#9db2b7" font-size="12">0</text><line x1="58" x2="500" y1="208.5" y2="208.5" stroke="#4d5f65" stroke-width="1"/><text x="50" y="212.5" text-anchor="end" fill="#9db2b7" font-size="12">0.2</text><line x1="58" x2="500" y1="145.0" y2="145.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="149.0" text-anchor="end" fill="#9db2b7" font-size="12">0.4</text><line x1="58" x2="500" y1="81.5" y2="81.5" stroke="#4d5f65" stroke-width="1"/><text x="50" y="85.5" text-anchor="end" fill="#9db2b7" font-size="12">0.6</text><line x1="58" x2="500" y1="18.0" y2="18.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#9db2b7" font-size="12">0.8</text><text x="58.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">0</text><text x="205.3" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">2</text><text x="352.7" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">4</text><text x="500.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">6</text><line x1="58" x2="500" y1="272" y2="272" stroke="#5e7278" stroke-width="1"/><text x="279.0" y="314" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Angle of attack α (°)</text><text transform="translate(14 145.0) rotate(-90)" text-anchor="middle" fill="#c3d5d9" font-size="12.5">C<tspan baseline-shift="sub" font-size="9">L</tspan></text><path d="M58.0 194.2 L279.0 105.3 L500.0 24.0" fill="none" stroke="#a1e6f3" stroke-width="2" /><circle cx="58.0" cy="194.2" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 0, 0.245</title></circle><circle cx="279.0" cy="105.3" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 3, 0.525</title></circle><circle cx="500.0" cy="24.0" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 6, 0.781</title></circle><path d="M58.0 190.4 L279.0 109.1" fill="none" stroke="#ff3d3d" stroke-width="2" stroke-dasharray="6 5"/><circle cx="58.0" cy="190.4" r="4.5" fill="#ff3d3d" stroke="#3a494d" stroke-width="2"><title>XFLR5 (wing and tail): 0, 0.257</title></circle><circle cx="279.0" cy="109.1" r="4.5" fill="#ff3d3d" stroke="#3a494d" stroke-width="2"><title>XFLR5 (wing and tail): 3, 0.513</title></circle></svg><p class=cnote>Lift agrees within 5 %. Slope 0.089 per degree.</p></figure><figure class="chartfig"><figcaption>Drag coefficient vs angle of attack</figcaption><div class=legend><span><i style="background:#a1e6f3"></i>OpenFOAM (whole aircraft)</span><span><i style="background:#ff3d3d"></i>XFLR5 (wing and tail)</span></div><svg viewBox="0 0 520 320" role="img" aria-label="Drag coefficient vs angle of attack" class="chart"><line x1="58" x2="500" y1="272.0" y2="272.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="276.0" text-anchor="end" fill="#9db2b7" font-size="12">0</text><line x1="58" x2="500" y1="187.3" y2="187.3" stroke="#4d5f65" stroke-width="1"/><text x="50" y="191.3" text-anchor="end" fill="#9db2b7" font-size="12">0.02</text><line x1="58" x2="500" y1="102.7" y2="102.7" stroke="#4d5f65" stroke-width="1"/><text x="50" y="106.7" text-anchor="end" fill="#9db2b7" font-size="12">0.04</text><line x1="58" x2="500" y1="18.0" y2="18.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#9db2b7" font-size="12">0.06</text><text x="58.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">0</text><text x="205.3" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">2</text><text x="352.7" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">4</text><text x="500.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">6</text><line x1="58" x2="500" y1="272" y2="272" stroke="#5e7278" stroke-width="1"/><text x="279.0" y="314" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Angle of attack α (°)</text><text transform="translate(14 145.0) rotate(-90)" text-anchor="middle" fill="#c3d5d9" font-size="12.5">C<tspan baseline-shift="sub" font-size="9">D</tspan></text><path d="M58.0 155.6 L279.0 116.6 L500.0 34.1" fill="none" stroke="#a1e6f3" stroke-width="2" /><circle cx="58.0" cy="155.6" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 0, 0.0275</title></circle><circle cx="279.0" cy="116.6" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 3, 0.0367</title></circle><circle cx="500.0" cy="34.1" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>OpenFOAM (whole aircraft): 6, 0.0562</title></circle><path d="M58.0 208.5 L279.0 175.9" fill="none" stroke="#ff3d3d" stroke-width="2" stroke-dasharray="6 5"/><circle cx="58.0" cy="208.5" r="4.5" fill="#ff3d3d" stroke="#3a494d" stroke-width="2"><title>XFLR5 (wing and tail): 0, 0.015</title></circle><circle cx="279.0" cy="175.9" r="4.5" fill="#ff3d3d" stroke="#3a494d" stroke-width="2"><title>XFLR5 (wing and tail): 3, 0.0227</title></circle></svg><p class=cnote>CFD drag is 1.6 to 1.8 times higher: it includes the fuselage and assumes turbulent flow everywhere.</p></figure><figure class="chartfig"><figcaption>Neutral point before and after moving the wing</figcaption><svg viewBox="0 0 520 320" role="img" aria-label="Neutral point before and after moving the wing" class="chart"><line x1="58" x2="500" y1="272.0" y2="272.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="276.0" text-anchor="end" fill="#9db2b7" font-size="12">360</text><line x1="58" x2="500" y1="187.3" y2="187.3" stroke="#4d5f65" stroke-width="1"/><text x="50" y="191.3" text-anchor="end" fill="#9db2b7" font-size="12">370</text><line x1="58" x2="500" y1="102.7" y2="102.7" stroke="#4d5f65" stroke-width="1"/><text x="50" y="106.7" text-anchor="end" fill="#9db2b7" font-size="12">380</text><line x1="58" x2="500" y1="18.0" y2="18.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#9db2b7" font-size="12">390</text><text x="58.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">275</text><text x="279.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">285</text><text x="500.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">295</text><line x1="58" x2="500" y1="272" y2="272" stroke="#5e7278" stroke-width="1"/><text x="279.0" y="314" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Wing leading edge position (mm)</text><text transform="translate(14 145.0) rotate(-90)" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Neutral point (mm)</text><path d="M58.0 241.5 L500.0 87.4" fill="none" stroke="#a1e6f3" stroke-width="2" /><circle cx="58.0" cy="241.5" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>Neutral point: 275, 363.6</title></circle><circle cx="500.0" cy="87.4" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>Neutral point: 295, 381.8</title></circle></svg><p class=cnote>Moving the wing 20 mm aft moved the neutral point 18.2 mm, which turned an unstable layout into a stable one without ballast.</p></figure><figure class="chartfig"><figcaption>Trim speed vs centre of gravity</figcaption><svg viewBox="0 0 520 320" role="img" aria-label="Trim speed vs centre of gravity" class="chart"><line x1="58" x2="500" y1="272.0" y2="272.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="276.0" text-anchor="end" fill="#9db2b7" font-size="12">18</text><line x1="58" x2="500" y1="208.5" y2="208.5" stroke="#4d5f65" stroke-width="1"/><text x="50" y="212.5" text-anchor="end" fill="#9db2b7" font-size="12">19</text><line x1="58" x2="500" y1="145.0" y2="145.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="149.0" text-anchor="end" fill="#9db2b7" font-size="12">20</text><line x1="58" x2="500" y1="81.5" y2="81.5" stroke="#4d5f65" stroke-width="1"/><text x="50" y="85.5" text-anchor="end" fill="#9db2b7" font-size="12">21</text><line x1="58" x2="500" y1="18.0" y2="18.0" stroke="#4d5f65" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#9db2b7" font-size="12">22</text><text x="58.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">335</text><text x="279.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">340</text><text x="500.0" y="290" text-anchor="middle" fill="#9db2b7" font-size="12">345</text><line x1="58" x2="500" y1="272" y2="272" stroke="#5e7278" stroke-width="1"/><text x="279.0" y="314" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Centre of gravity, mm from the nose</text><text transform="translate(14 145.0) rotate(-90)" text-anchor="middle" fill="#c3d5d9" font-size="12.5">Trim speed (m/s)</text><path d="M58.0 68.8 L279.0 145.0 L500.0 221.2" fill="none" stroke="#a1e6f3" stroke-width="2" /><circle cx="58.0" cy="68.8" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>Trim speed: 335, 21.2</title></circle><circle cx="279.0" cy="145.0" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>Trim speed: 340, 20</title></circle><circle cx="500.0" cy="221.2" r="4.5" fill="#a1e6f3" stroke="#3a494d" stroke-width="2"><title>Trim speed: 345, 18.8</title></circle></svg><p class=cnote>Static margin at the same points: 24.0 %, 21.4 %, 18.9 %. Moving the CG aft makes the aircraft slower and less stable at the same time.</p></figure><figure class="chartfig"><figcaption>Mass budget, 3 November balance sheet (1575 g)</figcaption><svg viewBox="0 0 520 250" role="img" aria-label="Mass budget, 3 November balance sheet (1575 g)" class="chart"><text x="190" y="23" text-anchor="end" fill="#c3d5d9" font-size="12.5">Printed airframe and spars</text><path d="M200 12 h253.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-253.2 Z" fill="#a1e6f3"><title>Printed airframe and spars: 546 g</title></path><text x="465.2" y="23" fill="#f1f9fb" font-size="12.5">546 g</text><text x="190" y="53" text-anchor="end" fill="#c3d5d9" font-size="12.5">Battery 4S 7000 mAh</text><path d="M200 42 h256.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-256.0 Z" fill="#a1e6f3"><title>Battery 4S 7000 mAh: 552 g</title></path><text x="468.0" y="53" fill="#f1f9fb" font-size="12.5">552 g</text><text x="190" y="83" text-anchor="end" fill="#c3d5d9" font-size="12.5">Motor and propeller</text><path d="M200 72 h52.1 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-52.1 Z" fill="#a1e6f3"><title>Motor and propeller: 119 g</title></path><text x="264.1" y="83" fill="#f1f9fb" font-size="12.5">119 g</text><text x="190" y="113" text-anchor="end" fill="#c3d5d9" font-size="12.5">Camera</text><path d="M200 102 h36.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-36.0 Z" fill="#a1e6f3"><title>Camera: 85 g</title></path><text x="248.0" y="113" fill="#f1f9fb" font-size="12.5">85 g</text><text x="190" y="143" text-anchor="end" fill="#c3d5d9" font-size="12.5">Flight electronics</text><path d="M200 132 h69.5 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-69.5 Z" fill="#a1e6f3"><title>Flight electronics: 156 g</title></path><text x="281.5" y="143" fill="#f1f9fb" font-size="12.5">156 g</text><text x="190" y="173" text-anchor="end" fill="#c3d5d9" font-size="12.5">Wiring</text><path d="M200 162 h29.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-29.0 Z" fill="#a1e6f3"><title>Wiring: 70 g</title></path><text x="241.0" y="173" fill="#f1f9fb" font-size="12.5">70 g</text><text x="190" y="203" text-anchor="end" fill="#c3d5d9" font-size="12.5">Servos and pushrods</text><path d="M200 192 h15.8 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-15.8 Z" fill="#a1e6f3"><title>Servos and pushrods: 42 g</title></path><text x="227.8" y="203" fill="#f1f9fb" font-size="12.5">42 g</text><text x="190" y="233" text-anchor="end" fill="#c3d5d9" font-size="12.5">Airspeed sensor</text><path d="M200 222 h-0.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h--0.2 Z" fill="#a1e6f3"><title>Airspeed sensor: 8 g</title></path><text x="211.8" y="233" fill="#f1f9fb" font-size="12.5">8 g</text></svg><p class=cnote>The airframe and the battery are two thirds of the mass. The current all-up estimate is 1.73 kg with the hatches and later additions.</p></figure></div>
+      <p class="rv" style="margin-top:28px">More evidence: <a href="buteo-aerodynamics.html">CFD pressure and flow images</a> · <a href="buteo-layout.html">component layout and CG</a> · <a href="build.html">thrust rig and wiring diagram</a> · <a href="progress.html#log">design log</a> · <a href="progress.html#progress">interim reports</a></p>
+    </div>
+  </section>
+
+  <section class="s" style="border-bottom:none">
+    <div class="wrap">
+      <div class="status-note rv">
+        <svg viewBox="0 0 24 24"><path d="M12 9v4M12 16.5h.01M10.3 3.9 2.5 17.5A1.5 1.5 0 0 0 3.8 20h16.4a1.5 1.5 0 0 0 1.3-2.5L13.7 3.9a1.5 1.5 0 0 0-2.6 0Z"/></svg>
+        <div>
+          <p>UAV SILM is an ongoing student STEAM project, not a finished aircraft. Every figure on this page (mass, endurance, cost, balance, control response) is a theoretical estimate from CFD analysis and hand calculation, not from flight-test data. The 3D models show our CAD and simulation results, not a built aircraft.</p>
+          <p>We have not held formal discussions with Kaitseliit or the Estonian Defence Forces; we present the platform as a design study and a longer-term aim toward a working, versatile aircraft.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <img class="wm" src="images/logo_mark.svg" alt="" width="720" height="720" loading="lazy" decoding="async">
+  <div class="wrap">
+    <div class="flogos">
+      <div class="fl"><img src="images/logo_icon.svg" alt="UAV SILM logo" width="96" height="96" loading="lazy" decoding="async"> UAV SILM</div>
+      <img class="crest" src="images/crest.png" alt="Gustav Adolfi Gümnaasium crest" width="200" height="172" loading="lazy" decoding="async">
+    </div>
+    <div class="fgrid">
+      <div class="fcol">
+        <div class="ftag">Aircraft</div>
+        <a href="./">Home</a>
+        <a href="buteo.html">SILM Buteo</a>
+        <a href="monedula.html">SILM Monedula</a>
+        <div class="ftag" style="margin-top:18px">Student project</div>
+        <a href="about.html">About</a>
+        <a href="build.html">Build and tests</a>
+        <a href="progress.html">Progress</a>
+        <a href="results.html">Final report</a>
+        <a href="progress.html#log">Design log</a>
+      </div>
+      <div class="fcol">
+        <div class="ftag">Team</div>
+        <p>UAV SILM is developed by Romet Salvador Lehari (Romet Lehari), project management and flight dynamics; Ludvig Janisk, 3D modelling and research; and Karl-Robin Koppel, electronics. Gustav Adolfi Gümnaasium, Tallinn, Estonia.</p>
+      </div>
+      <div class="fcol">
+        <div class="ftag">Contact</div>
+        <a href="#">team@uavsilm.example (placeholder)</a>
+        <a href="#">github.com/uav-silm (placeholder)</a>
+        <a href="#">Instagram (placeholder)</a>
+      </div>
+    </div>
+    <p class="fcol" lang="et" style="margin-top:26px; position:relative"><span style="font-size:13.5px; color:var(--faint)">Eesti keeles: UAV SILM on Gustav Adolfi Gümnaasiumi õpilaste Romet Salvador Lehari, Ludvig Janiski ja Karl-Robin Koppeli STEAM-projekt: käsitsi startivad, 3D-prinditud fikseeritud tiivaga mehitamata õhusõidukid (droonid) vaatluseks ja luureks.</span></p>
+    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 8 December 2026</span></div>
+    <div class="privacy hb">
+      <button class="reveal-btn" type="button">Privacy policy <span class="chev">↓</span></button>
+      <div class="acc-wrap"><div class="acc-body">
+        <p>This site is a personal, non-commercial student project.</p>
+        <p>Basic technical data (such as IP address and browser type) is processed by the hosting provider (GitHub) for the security and operation of the site.</p>
+        <p>We collect no additional personal data unless you contact us directly.</p>
+        <p>We use no tracking or analytics cookies, and the site loads no external fonts or scripts. The 3D viewers run entirely in your browser from files on this site and send nothing anywhere.</p>
+        <p>You can contact us to ask for any data we hold about you to be deleted.</p>
+      </div></div>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close image">Close</button><img alt=""><p></p></div>
+<button class="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script src="assets/site.js?v=20261122c"></script>
+</body>
+</html>

@@ -28,7 +28,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261208g">
+<link rel="stylesheet" href="assets/site.css?v=20261208h">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Build and testing | UAV SILM student project", "url": "https://www.uavsilm.eu/build.html", "description": "How the UAV SILM aircraft are built and tested: thrust rig, electronics and test plan.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "url": "https://www.uavsilm.eu/images/og-uav-silm.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/rig.jpg", "url": "https://www.uavsilm.eu/images/rig.jpg", "caption": "UAV SILM motor thrust test rig: pivoted aluminium arm on printed mounts with LCD display"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sensor.jpg", "url": "https://www.uavsilm.eu/images/sensor.jpg", "caption": "Vernier Go Direct force sensor on the thrust rig"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/parts.jpg", "url": "https://www.uavsilm.eu/images/parts.jpg", "caption": "3D printed tube mounts for the thrust rig on the base plate"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/assembled.jpg", "url": "https://www.uavsilm.eu/images/assembled.jpg", "caption": "Assembled thrust rig frame for UAV SILM motor testing"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/workbench.jpg", "url": "https://www.uavsilm.eu/images/workbench.jpg", "caption": "Thrust rig parts and tools on the workbench"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cad_adapter.jpg", "url": "https://www.uavsilm.eu/images/cad_adapter.jpg", "caption": "CAD model of the motor adapter for the thrust rig"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cad_holder.jpg", "url": "https://www.uavsilm.eu/images/cad_holder.jpg", "caption": "CAD model of the force sensor holder"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sketch_v1.jpg", "url": "https://www.uavsilm.eu/images/sketch_v1.jpg", "caption": "Hand sketch of thrust rig version 1"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sketch_v5.jpg", "url": "https://www.uavsilm.eu/images/sketch_v5.jpg", "caption": "Hand sketch of thrust rig version 5"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/circuit.jpg", "url": "https://www.uavsilm.eu/images/circuit.jpg", "caption": "UAV SILM wiring diagram: Matek H743-WING flight controller with ESC, GPS, airspeed sensor, a radio receiver and four servos"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_fuselage.jpg", "url": "https://www.uavsilm.eu/images/monedula_fuselage.jpg", "caption": "Exploded Monedula fuselage with PETG couplers"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_wingroot.jpg", "url": "https://www.uavsilm.eu/images/monedula_wingroot.jpg", "caption": "Monedula wing root connection"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_hinges.jpg", "url": "https://www.uavsilm.eu/images/monedula_hinges.jpg", "caption": "TPU flex hinges in an aileron"}]}]</script>
 </head>
 <body class="proj">
@@ -43,6 +43,7 @@
       <a href="about.html#team">Team</a>
       <a href="build.html" class="on" aria-current="page">Build and tests</a>
       <a href="progress.html">Progress</a>
+        <a href="results.html">Final report</a>
       <a href="progress.html#log">Design log</a>
       <span class="sep" aria-hidden="true"></span>
       <a href="./" class="back">The aircraft <svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -61,6 +62,7 @@
     <li><a class="mi" href="about.html#team"><b>Team</b><span>Who does what</span></a></li>
     <li><a class="mi on" href="build.html"><b>Build and tests</b><span>Thrust rig, electronics and test plan</span></a></li>
     <li><a class="mi" href="progress.html"><b>Progress</b><span>Lessons, interim report and timeline</span></a></li>
+    <li><a class="mi" href="results.html"><b>Final report</b><span>How it went, photos, calculations and graphs</span></a></li>
     <li><a class="mi" href="progress.html#log"><b>Design log</b><span>Every design change, with dates</span></a></li>
     <li class="mgrp">Separate section</li>
     <li><a class="mi" href="./"><b>The aircraft</b><span>SILM Buteo and SILM Monedula</span></a></li>
@@ -151,14 +153,14 @@
                 <tr><td>Static thrust, AT2321 with 10 in propeller</td><td>14 Nov (24 Nov latest)</td><td><span class="tag next">Pending</span></td><td>On our thrust rig</td></tr>
                 <tr><td>Weighing printed parts, CG check</td><td>As parts are printed</td><td><span class="tag next">Pending</span></td><td>Replaces the estimated masses; sets the battery position</td></tr>
                 <tr><td>Ground systems check</td><td>After 30 Nov</td><td><span class="tag next">Pending</span></td><td>Control surfaces, link, failsafe</td></tr>
-                <tr><td>First hand-launch</td><td>Stretch goal</td><td><span class="tag next">Pending</span></td><td>Before 8 Dec if the airframe is complete</td></tr>
+                <tr><td>First hand-launch</td><td>After presentation</td><td><span class="tag next">Postponed</span></td><td>Airframe complete; we do not hold drone pilot certificates yet</td></tr>
                 <tr><td>Endurance and range validation</td><td>After presentation</td><td><span class="tag next">Pending</span></td><td>Checks the 100 min target</td></tr>
               </tbody>
             </table>
           </div>
           <div class="fig2">
-            <div class="ph"><div class="lbl">Image placeholder</div><div class="sub">launch / flight test photo</div></div>
-            <div class="ph"><div class="lbl">Image placeholder</div><div class="sub">telemetry / ground-station screenshot</div></div>
+            <figure class="photo"><img class="zoom" src="images/build_buteo_finished_angle.webp" alt="The finished SILM Buteo V6 airframe, primed grey" width="1428" height="1072" loading="lazy" decoding="async"><figcaption>The finished airframe, December. More in the <a href="results.html#photos">final report</a>.</figcaption></figure>
+            <figure class="photo"><img class="zoom" src="images/build_buteo_raw_print.webp" alt="The SILM Buteo airframe straight off the printer, before priming" width="900" height="1600" loading="lazy" decoding="async" style="object-fit:cover;aspect-ratio:1428/1072"><figcaption>Straight off the printer, before filling and priming.</figcaption></figure>
           </div>
         </div>
       </div>

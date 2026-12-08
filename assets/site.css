@@ -714,3 +714,38 @@ html::before { top: calc(var(--hdr) + var(--tabs) + 1px + env(safe-area-inset-to
 html::after { top: calc(var(--hdr) + var(--tabs) + 1px + env(safe-area-inset-top, 0px) + 44px + 14px); height: 2px;
   background: color-mix(in srgb, var(--signal) 70%, transparent); }
 html { background: var(--bg); }
+
+/* final report page */
+.report { display: grid; gap: 40px; margin-top: 28px; }
+.rblock h3 { margin: 0 0 12px; }
+.rblock ul { margin: 0; padding-left: 20px; display: grid; gap: 10px; max-width: 78ch; }
+.rblock li { color: var(--dim); }
+.rblock li b { color: var(--text); font-weight: 600; }
+.pgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 28px; }
+.pgrid figure { margin: 0; grid-column: span 3; }
+.pgrid figure:nth-child(n+3) { grid-column: span 2; }
+.pgrid img { width: 100%; height: 100%; max-height: 520px; object-fit: cover; border-radius: 6px; display: block; cursor: zoom-in; aspect-ratio: auto; }
+.pgrid figure:nth-child(n+3) img { aspect-ratio: 3 / 4; }
+.pgrid figcaption { font-size: 14px; color: var(--faint); margin-top: 8px; }
+.calcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px 36px; margin-top: 28px; }
+.calc h4 { margin: 0 0 8px; font-size: 16px; color: var(--cyan); }
+.calc .eq { font-size: 19px; color: var(--text); font-weight: 500; }
+.calc .sub { font-size: 15px; color: var(--dim); margin-top: 4px; }
+.calc .res { font-size: 17px; color: var(--signal); font-weight: 600; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.calc p { font-size: 14px; color: var(--faint); margin: 6px 0 0; }
+.charts { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 40px 44px; margin-top: 28px; }
+.chartfig { margin: 0; }
+.chartfig figcaption { font-weight: 600; color: var(--text); margin-bottom: 6px; }
+.chartfig .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; color: var(--dim); margin-bottom: 4px; }
+.chartfig .legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 7px; }
+.chart { width: 100%; height: auto; display: block; font-family: var(--display); }
+.chart circle { cursor: default; }
+.cnote { font-size: 14px; color: var(--faint); margin: 6px 0 0; }
+@media (max-width: 760px) {
+  .pgrid { grid-template-columns: 1fr 1fr; } .pgrid figure, .pgrid figure:nth-child(n+3) { grid-column: span 1; }
+  .pgrid figure:first-child { grid-column: span 2; }
+  .charts { grid-template-columns: 1fr; }
+}
+.fig2 figure.photo { margin: 0; }
+.fig2 figure.photo img { width: 100%; height: auto; border-radius: 6px; display: block; cursor: zoom-in; aspect-ratio: 1428 / 1072; object-fit: cover; }
+.fig2 figure.photo figcaption { font-size: 14px; color: var(--faint); margin-top: 8px; }
