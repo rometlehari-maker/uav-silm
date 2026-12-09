@@ -821,3 +821,4 @@ body.home-hero header.top { transition: background .4s ease, border-color .4s ea
   .hero-bottom { order: 1; padding-bottom: 16px; }
   .hero-side p { font-size: 14.5px; }
 }
+.pwin .pw-img, .pw-img.pw-photo { background: transparent !important; }
