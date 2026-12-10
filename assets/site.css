@@ -822,3 +822,6 @@ body.home-hero header.top { transition: background .4s ease, border-color .4s ea
   .hero-side p { font-size: 14.5px; }
 }
 .pwin .pw-img, .pw-img.pw-photo { background: transparent !important; }
+
+/* background bands removed (10 Dec) */
+body::before, body::after, html::before, html::after { content: none !important; display: none !important; }
