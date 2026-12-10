@@ -700,7 +700,7 @@ body { background: transparent; }
 body::before, body::after { content: ""; position: fixed; z-index: -1; pointer-events: none;
   top: -60vh; height: 220vh; left: 62vw; transform: rotate(28deg); transform-origin: 50% 50%; }
 body::before { width: clamp(140px, 16vw, 260px);
-  background: color-mix(in srgb, var(--cyan) 9%, transparent); }
+  background: color-mix(in srgb, var(--graphite) 70%, transparent); }
 body::after { width: 2px; margin-left: calc(clamp(140px, 16vw, 260px) + 22px);
   background: color-mix(in srgb, var(--signal) 70%, transparent); }
 @media (max-width: 760px) { body::before, body::after { left: 52vw; } }
