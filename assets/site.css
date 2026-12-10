@@ -802,8 +802,8 @@ body.home-hero header.top { transition: background .4s ease, border-color .4s ea
 .preload .pl-in { display: grid; justify-items: center; gap: 22px; transition: opacity .4s ease; }
 .preload.done .pl-in { opacity: 0; }
 .preload svg { width: 92px; height: 92px; }
-.preload .pl-bird { fill: none; stroke: #a1e6f3; stroke-width: 7; stroke-linejoin: round; stroke-dasharray: 2200; stroke-dashoffset: 2200; animation: pl-draw 1.6s cubic-bezier(.6,0,.2,1) forwards; }
-.preload .pl-fill { fill: #a1e6f3; opacity: 0; animation: pl-fill .6s ease 1.2s forwards; }
+.preload .pl-bird { fill: none; stroke: #e8e4da; stroke-width: 7; stroke-linejoin: round; stroke-dasharray: 2200; stroke-dashoffset: 2200; animation: pl-draw 1.6s cubic-bezier(.6,0,.2,1) forwards; }
+.preload .pl-fill { fill: #e8e4da; opacity: 0; animation: pl-fill .6s ease 1.2s forwards; }
 .preload .pl-eye { fill: #ff3d3d; transform-origin: 200px 216px; transform: scale(0); animation: pl-eye .5s cubic-bezier(.3,1.6,.5,1) 1.5s forwards; }
 .preload .pl-bar { width: 140px; height: 2px; background: rgba(241,249,251,.14); border-radius: 2px; overflow: hidden; }
 .preload .pl-bar i { display: block; height: 100%; width: 100%; background: #ff3d3d; transform-origin: left; transform: scaleX(0); transition: transform .35s ease; }
