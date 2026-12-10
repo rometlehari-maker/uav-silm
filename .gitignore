@@ -1,0 +1,13 @@
+# vendored / regenerable (see simulation/README.md)
+simulation/ardupilot/
+simulation/gcc-arm-none-eabi-*/
+# old website clone lives in its own repo (main branch)
+UAV-SILM-old/website-repo/
+# local tooling / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.trail/cache/
+.claude/
+opencode.json

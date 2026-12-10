@@ -1,0 +1,125 @@
+diff --git i/libraries/AP_GPS/AP_GPS_SITL.cpp w/libraries/AP_GPS/AP_GPS_SITL.cpp
+index 4b4e621..f65eb25 100644
+--- i/libraries/AP_GPS/AP_GPS_SITL.cpp
++++ w/libraries/AP_GPS/AP_GPS_SITL.cpp
+@@ -112,6 +112,68 @@ bool AP_GPS_SITL::read(void)
+     // state.vertical_accuracy = pkt.vertical_pos_accuracy;
+     // state.speed_accuracy = pkt.horizontal_vel_accuracy;
+ 
++    // Simulation-on-Hardware: honour SIM_GPS1_ENABLE and SIM_GPS1_JAM like PC SITL's
++    // SIM_GPS does (this backend used to report a perfect 3D fix whatever they said)
++    const auto &gp = sitl->gps[0];
++    state.horizontal_accuracy = state.vertical_accuracy = state.speed_accuracy = 0;  // as before
++    if (!gp.enabled) {
++        state.status = AP_GPS::NO_FIX;
++        state.num_sats = 0;
++        state.hdop = state.vdop = 9999;
++        state.have_speed_accuracy = state.have_horizontal_accuracy = state.have_vertical_accuracy = false;
++    } else if (gp.jam == 1) {
++        if (now - jam.last_jam_ms > 1000) {          // a new jamming episode
++            jam.jam_start_ms = now;
++            jam.blackout_ms = 1000U + (get_random16() % 5000);
++            jam.latitude = latitude;
++            jam.longitude = longitude;
++            jam.have_lock = false;
++            jam.num_sats = 0;
++            jam.vn = speedN; jam.ve = speedE; jam.vd = speedD;
++            jam.h_acc = jam.v_acc = 1; jam.s_acc = 0.3;
++        }
++        jam.last_jam_ms = now;
++        if (now - jam.jam_start_ms < jam.blackout_ms) {
++            jam.num_sats = 0;                         // total loss of signal at the start
++            jam.have_lock = false;
++        } else {
++            if ((now - jam.last_sats_change_ms)*0.001f > 2*fabsf(rand_float())/3.0f) {
++                jam.last_sats_change_ms = now;
++                jam.num_sats = 2 + (get_random16() % 15);
++                jam.have_lock = jam.num_sats >= 4 && (get_random16() % 2 == 1);
++            }
++            if ((now - jam.last_vz_change_ms)*0.001f > 2*fabsf(rand_float())/0.5f) {
++                jam.last_vz_change_ms = now;
++                jam.vd = rand_float() * 400;
++            }
++            if ((now - jam.last_vel_change_ms)*0.001f > 2*fabsf(rand_float())/0.8f) {
++                jam.last_vel_change_ms = now;
++                jam.vn = rand_float() * 400;
++                jam.ve = rand_float() * 400;
++            }
++            if ((now - jam.last_pos_change_ms)*0.001f > 2*fabsf(rand_float())/1.1f) {
++                jam.last_pos_change_ms = now;
++                jam.latitude += rand_float()*200 * LATLON_TO_M_INV * 1e-7;
++                jam.longitude += rand_float()*200 * LATLON_TO_M_INV * 1e-7;
++            }
++            if ((now - jam.last_acc_change_ms)*0.001f > 2*fabsf(rand_float())/3.0f) {
++                jam.last_acc_change_ms = now;
++                jam.v_acc = fabsf(rand_float())*300;
++                jam.h_acc = fabsf(rand_float())*300;
++                jam.s_acc = fabsf(rand_float())*50;
++            }
++        }
++        state.status = jam.have_lock ? AP_GPS::GPS_OK_FIX_3D : AP_GPS::NO_FIX;
++        state.num_sats = jam.num_sats;
++        state.location.lat = int32_t(constrain_float(jam.latitude, -90, 90)*1e7);
++        state.location.lng = int32_t(constrain_float(jam.longitude, -180, 180)*1e7);
++        state.velocity = Vector3f(jam.vn, jam.ve, jam.vd);
++        velocity_to_speed_course(state);
++        state.horizontal_accuracy = jam.h_acc;
++        state.vertical_accuracy = jam.v_acc;
++        state.speed_accuracy = jam.s_acc;
++    }
++
+     state.last_gps_time_ms = now;
+ 
+     return true;
+diff --git i/libraries/AP_GPS/AP_GPS_SITL.h w/libraries/AP_GPS/AP_GPS_SITL.h
+index 53a2185..074a8d8 100644
+--- i/libraries/AP_GPS/AP_GPS_SITL.h
++++ w/libraries/AP_GPS/AP_GPS_SITL.h
+@@ -35,6 +35,24 @@ public:
+ private:
+ 
+     uint32_t last_update_ms;
++
++    // SIM_GPS1_JAM on Simulation-on-Hardware (same model as SITL/SIM_GPS.cpp)
++    struct {
++        uint32_t last_jam_ms;
++        uint32_t jam_start_ms;
++        uint32_t blackout_ms;
++        uint32_t last_sats_change_ms;
++        uint32_t last_vz_change_ms;
++        uint32_t last_vel_change_ms;
++        uint32_t last_pos_change_ms;
++        uint32_t last_acc_change_ms;
++        double latitude;
++        double longitude;
++        bool have_lock;
++        uint8_t num_sats;
++        float vn, ve, vd;
++        float h_acc, v_acc, s_acc;
++    } jam;
+ };
+ 
+ #endif  // AP_SIM_GPS_ENABLED
+diff --git i/libraries/AP_HAL/SIMState.cpp w/libraries/AP_HAL/SIMState.cpp
+index 180be37..acfbe84 100644
+--- i/libraries/AP_HAL/SIMState.cpp
++++ w/libraries/AP_HAL/SIMState.cpp
+@@ -131,6 +131,18 @@ void SIMState::fdm_input_local(void)
+     }
+     if (_sitl) {
+         sitl_model->fill_fdm(_sitl->state);
++        // UAV-SILM: simulated pitot pressure (as AP_HAL_SITL/sitl_airspeed.cpp
++        // does for PC SITL), so ARSPD_TYPE=100 works on hardware too
++        for (uint8_t i=0; i<AIRSPEED_MAX_SENSORS; i++) {
++            const auto &arspd = _sitl->airspeed[i];
++            float airspeed = _sitl->state.airspeed / AP_Baro::get_EAS2TAS_for_alt_amsl(_sitl->state.altitude);
++            float diff_pressure = sq(airspeed) / arspd.ratio;
++            airspeed = sqrtf(fabsf(arspd.ratio*(diff_pressure + arspd.noise * rand_float())));
++            if (is_positive(arspd.fail)) {
++                airspeed = arspd.fail;
++            }
++            _sitl->state.airspeed_raw_pressure[i] = sq(airspeed) / arspd.ratio;
++        }
+     }
+ 
+     // output JSON state to ride along flight controllers

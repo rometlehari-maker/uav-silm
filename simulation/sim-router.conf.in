@@ -1,0 +1,14 @@
+# mavlink-routerd for SIMULATION mode only (written to state/sim-router.conf by enter_sim.sh)
+[General]
+TcpServerPort = 5760
+ReportStats = false
+MavlinkDialect = ardupilotmega
+
+[UartEndpoint fc_sim]
+Device = @DEVICE@
+Baud = 115200
+
+[UdpEndpoint local]
+Mode = Server
+Address = 127.0.0.1
+Port = 14550

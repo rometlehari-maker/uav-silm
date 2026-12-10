@@ -1,0 +1,10 @@
+[Unit]
+Description=SILM MAVLink router (flight controller <-> recon, GPS bridge, 4G ground link)
+
+[Service]
+ExecStart=%h/.local/bin/mavlink-routerd -c %h/onboard/link/mavlink-router.conf
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Tailscale (unprivileged, userspace networking) - laptop <-> Pi over 4G
+# Used until link/setup_root.sh installs the system tailscaled (which takes over this state).
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/tailscaled --tun=userspace-networking --statedir=%h/.local/share/tailscale --socket=%t/tailscaled.sock --port=41641
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

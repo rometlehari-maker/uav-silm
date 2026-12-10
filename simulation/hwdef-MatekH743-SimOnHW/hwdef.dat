@@ -1,0 +1,17 @@
+# UAV-SILM: Simulation-on-Hardware for the Matek H743-WING V3.
+# The real flight controller runs ArduPlane with ArduPilot's physics
+# simulator built in (sensors are simulated; no real sensor/servo is used for
+# flight). For BENCH SIMULATION ONLY - never fly with this firmware.
+include ../MatekH743/hwdef.dat
+include ../include/SimOnHW.inc
+
+define CHIBIOS_SHORT_BOARD_NAME "MatekH743SimOnHW"
+define AP_BOOTLOADER_FLASHING_ENABLED 0
+
+# make room for the simulator
+undef HAL_MOUNT_ENABLED
+define HAL_MOUNT_ENABLED 0
+undef HAL_ADSB_ENABLED
+define HAL_ADSB_ENABLED 0
+undef AP_SIM_INS_FILE_ENABLED
+define AP_SIM_INS_FILE_ENABLED 0

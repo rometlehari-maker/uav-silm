@@ -1,0 +1,7 @@
+# UAV-SILM hardware overlay (this aircraft's parts), applied on top of the
+# Ground Station's generated silm_flight.param.
+# GPS comes from the SIM7600E-H's GNSS through the Pi (silm-gps-bridge -> GPS_INPUT)
+GPS1_TYPE,14
+# Matek ASPD-4525 = MS4525 on I2C (FC found it on bus 0, SDA2/SCL2 pads)
+ARSPD_TYPE,1
+ARSPD_BUS,0

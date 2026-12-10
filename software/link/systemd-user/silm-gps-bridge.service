@@ -1,0 +1,12 @@
+[Unit]
+Description=SILM GPS bridge (SIM7600E-H GNSS -> flight controller GPS_INPUT)
+After=silm-router.service
+Wants=silm-router.service
+
+[Service]
+ExecStart=%h/silm-venv/bin/python %h/onboard/link/silm_gps_bridge.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
