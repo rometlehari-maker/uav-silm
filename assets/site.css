@@ -6,7 +6,7 @@
 
   :root{
     --bg:#3a494d; --panel:#425358; --panel-2:#4a5d63; --line:#5e7278; --line-soft:#4d5f65;
-    --cyan:#a1e6f3; --cyan-dim:#78bcc9; --amber:#f0b64a; --red:#e88a7a; --signal:#ff3d3d; --signal-t:#ff3d3d; --signal-h:#ff3d3d; --violet:#c49cf0;
+    --cyan:#e8e4da; --cyan-dim:#b8b3a7; --amber:#f0b64a; --red:#e88a7a; --signal:#ff3d3d; --signal-t:#ff3d3d; --signal-h:#ff3d3d; --violet:#c49cf0;
     --text:#f1f9fb; --dim:#c3d5d9; --faint:#9db2b7;
     --display:'Bricolage Grotesque','IBM Plex Mono';
     --mono:'IBM Plex Mono','Bricolage Grotesque';
