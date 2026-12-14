@@ -28,7 +28,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261210d">
+<link rel="stylesheet" href="assets/site.css?v=20261214a">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Build and testing | UAV SILM student project", "url": "https://www.uavsilm.eu/build.html", "description": "How the UAV SILM aircraft are built and tested: thrust rig, electronics and test plan.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "url": "https://www.uavsilm.eu/images/og-uav-silm.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/rig.jpg", "url": "https://www.uavsilm.eu/images/rig.jpg", "caption": "UAV SILM motor thrust test rig: pivoted aluminium arm on printed mounts with LCD display"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sensor.jpg", "url": "https://www.uavsilm.eu/images/sensor.jpg", "caption": "Vernier Go Direct force sensor on the thrust rig"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/parts.jpg", "url": "https://www.uavsilm.eu/images/parts.jpg", "caption": "3D printed tube mounts for the thrust rig on the base plate"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/assembled.jpg", "url": "https://www.uavsilm.eu/images/assembled.jpg", "caption": "Assembled thrust rig frame for UAV SILM motor testing"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/workbench.jpg", "url": "https://www.uavsilm.eu/images/workbench.jpg", "caption": "Thrust rig parts and tools on the workbench"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cad_adapter.jpg", "url": "https://www.uavsilm.eu/images/cad_adapter.jpg", "caption": "CAD model of the motor adapter for the thrust rig"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cad_holder.jpg", "url": "https://www.uavsilm.eu/images/cad_holder.jpg", "caption": "CAD model of the force sensor holder"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sketch_v1.jpg", "url": "https://www.uavsilm.eu/images/sketch_v1.jpg", "caption": "Hand sketch of thrust rig version 1"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/sketch_v5.jpg", "url": "https://www.uavsilm.eu/images/sketch_v5.jpg", "caption": "Hand sketch of thrust rig version 5"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/circuit.jpg", "url": "https://www.uavsilm.eu/images/circuit.jpg", "caption": "UAV SILM wiring diagram: Matek H743-WING flight controller with ESC, GPS, airspeed sensor, a radio receiver and four servos"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_fuselage.jpg", "url": "https://www.uavsilm.eu/images/monedula_fuselage.jpg", "caption": "Exploded Monedula fuselage with PETG couplers"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_wingroot.jpg", "url": "https://www.uavsilm.eu/images/monedula_wingroot.jpg", "caption": "Monedula wing root connection"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/monedula_hinges.jpg", "url": "https://www.uavsilm.eu/images/monedula_hinges.jpg", "caption": "TPU flex hinges in an aileron"}]}]</script>
 </head>
 <body class="proj">
@@ -70,7 +70,7 @@
 </div>
 
 <main id="main">
-<div class="pband"><div class="wrap"><div class="pband-t">Student project</div><p>Thrust rig, electronics and how we will test before the first flight.</p></div></div>
+<div class="pband"><div class="wrap"><div class="pband-t">Student project</div></div></div>
 
 
   <section class="s" id="build">
@@ -94,9 +94,9 @@
               <p>The motor sits at a fixed station on a pivoted aluminium arm. Propeller thrust lifts the arm, which pulls a line attached to a Vernier Go Direct force sensor. A hard stop limits travel to a few millimetres, so the geometry stays fixed and only the head mass changes between tests.</p>
             </div>
             <div class="cards c2" style="margin-top:0; grid-template-columns:1fr">
-              <div class="hovercard"><div class="card-k">Conversion</div><div class="card-t" style="font-family:var(--mono); font-size:1rem; font-weight:500">T = ((F − F<sub>arm</sub>) / R − m·g) · 1000 / g</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>F is the live line force, F<sub>arm</sub> the reading with the head removed, R = L<sub>motor</sub> / L<sub>line</sub> the lever ratio, m the mass of motor, adapter and propeller, and g = 9.807 m/s². R and F<sub>arm</sub> are measured once and stored. T is net thrust in grams.</p></div></div></div>
-              <div class="hovercard"><div class="card-k">Electronics and software</div><div class="card-t">Raspberry Pi 3 and Python</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>The sensor connects over USB; a 16×2 LCD shows thrust and head mass.</li><li>A Python script (RPLCD, godirect, RPi.GPIO) asks for the head mass and applies the formula.</li><li>Throttle comes from a manual servo tester on the 4S, ESC and motor chain; voltage and current are read with a multimeter.</li></ul></div></div></div>
-              <div class="hovercard"><div class="card-k">Safety</div><div class="card-t">Prop off until armed</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Propeller removed for first power-up and ESC calibration.</li><li>Throttle down, battery off before any change of propeller or motor.</li><li>Propeller disc kept clear; no sustained high current through meter leads.</li></ul></div></div></div>
+              <div class="hovercard"><div class="card-t">Conversion</div><div class="card-t" style="font-family:var(--mono); font-size:1rem; font-weight:500">T = ((F − F<sub>arm</sub>) / R − m·g) · 1000 / g</div><div class="hc-wrap"><div class="hc-panel"><p>F is the live line force, F<sub>arm</sub> the reading with the head removed, R = L<sub>motor</sub> / L<sub>line</sub> the lever ratio, m the mass of motor, adapter and propeller, and g = 9.807 m/s². R and F<sub>arm</sub> are measured once and stored. T is net thrust in grams.</p></div></div></div>
+              <div class="hovercard"><div class="card-t">Raspberry Pi 3 and Python</div><div class="hc-wrap"><div class="hc-panel"><ul><li>The sensor connects over USB; a 16×2 LCD shows thrust and head mass.</li><li>A Python script (RPLCD, godirect, RPi.GPIO) asks for the head mass and applies the formula.</li><li>Throttle comes from a manual servo tester on the 4S, ESC and motor chain; voltage and current are read with a multimeter.</li></ul></div></div></div>
+              <div class="hovercard"><div class="card-t">Prop off until armed</div><div class="hc-wrap"><div class="hc-panel"><ul><li>Propeller removed for first power-up and ESC calibration.</li><li>Throttle down, battery off before any change of propeller or motor.</li><li>Propeller disc kept clear; no sustained high current through meter leads.</li></ul></div></div></div>
             </div>
           </div>
           <div class="gallery">
@@ -115,9 +115,9 @@
         <div class="panel" role="tabpanel">
           <figure><img class="zoom" src="images/circuit.jpg" alt="UAV SILM wiring diagram: Matek H743-WING flight controller with ESC, GPS, airspeed sensor, a radio receiver and four servos" data-cap="Wiring and communications diagram for the aircraft. The ExpressLRS receiver drawn here is not fitted: the aircraft flies with no radio-control link." width="1491" height="546" loading="lazy" decoding="async"><figcaption>Wiring and communications diagram. The ExpressLRS receiver shown is not fitted. Click to enlarge.</figcaption></figure>
           <div class="cards c3" style="margin-top:22px">
-            <div class="hovercard"><div class="card-k">Power</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>4S LiPo through an arming plug to the flight controller and the 60 A ESC, which drives the motor. The ESC's own BEC output is left unconnected.</p></div></div></div>
-            <div class="hovercard"><div class="card-k">Sensors</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>GPS and compass on UART4 and I²C, and the digital airspeed sensor on I²C, all on the Matek H743-WING V3.</p></div></div></div>
-            <div class="hovercard"><div class="card-k">Control and link</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>No radio receiver: missions are uploaded over USB from the laptop planner. Four servos for ailerons and ruddervators are powered from the controller's servo rail.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Power</div><div class="hc-wrap"><div class="hc-panel"><p>4S LiPo through an arming plug to the flight controller and the 60 A ESC, which drives the motor. The ESC's own BEC output is left unconnected.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Sensors</div><div class="hc-wrap"><div class="hc-panel"><p>GPS and compass on UART4 and I²C, and the digital airspeed sensor on I²C, all on the Matek H743-WING V3.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Control and link</div><div class="hc-wrap"><div class="hc-panel"><p>No radio receiver: missions are uploaded over USB from the laptop planner. Four servos for ailerons and ruddervators are powered from the controller's servo rail.</p></div></div></div>
           </div>
           <p class="note">The physical circuit is due on 30 November. The encrypted 4G link is planned as a later addition to the core flight system. Where each part sits in the fuselage is shown in <a href="buteo-layout.html">Inside the airframe</a>.</p>
         </div>
@@ -207,13 +207,12 @@
       </div>
       <div class="fcol">
         <div class="ftag">Contact</div>
-        <a href="#">team@uavsilm.example (placeholder)</a>
-        <a href="#">github.com/uav-silm (placeholder)</a>
-        <a href="#">Instagram (placeholder)</a>
+        <a href="mailto:uavsilm.team@gmail.com">uavsilm.team@gmail.com</a>
+        <a href="https://www.instagram.com/uavsilm/" rel="noopener">Instagram @uavsilm</a>
       </div>
     </div>
     <p class="fcol" lang="et" style="margin-top:26px; position:relative"><span style="font-size:13.5px; color:var(--faint)">Eesti keeles: UAV SILM on Gustav Adolfi Gümnaasiumi õpilaste Romet Salvador Lehari, Ludvig Janiski ja Karl-Robin Koppeli STEAM-projekt: käsitsi startivad, 3D-prinditud fikseeritud tiivaga mehitamata õhusõidukid (droonid) vaatluseks ja luureks.</span></p>
-    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 22 November 2026</span></div>
+    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 14 December 2026</span></div>
     <div class="privacy hb">
       <button class="reveal-btn" type="button">Privacy policy <span class="chev">↓</span></button>
       <div class="acc-wrap"><div class="acc-body">

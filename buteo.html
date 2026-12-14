@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="assets/silm3d.js">
-<link rel="stylesheet" href="assets/site.css?v=20261210d">
+<link rel="stylesheet" href="assets/site.css?v=20261214a">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "SILM Buteo | UAV SILM", "url": "https://www.uavsilm.eu/buteo.html", "description": "SILM Buteo, the first UAV SILM airframe: a 1.4 m hand-launched, 3D-printed fixed-wing ISR UAV. Interactive 3D model, features, specifications and calculated performance.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-buteo-photo.jpg", "url": "https://www.uavsilm.eu/images/og-buteo-photo.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/render_top.jpg", "url": "https://www.uavsilm.eu/images/render_top.jpg", "caption": "UAV SILM fixed-wing UAV, top view CAD render showing the 1.4 m tapered wing and V-tail"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/perspective.jpg", "url": "https://www.uavsilm.eu/images/perspective.jpg", "caption": "SILM Buteo perspective CAD render from above"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_side.webp", "url": "https://www.uavsilm.eu/images/buteo_side.webp", "caption": "SILM Buteo side view"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_top.webp", "url": "https://www.uavsilm.eu/images/buteo_top.webp", "caption": "SILM Buteo top view"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_rear.webp", "url": "https://www.uavsilm.eu/images/buteo_rear.webp", "caption": "SILM Buteo from behind, showing the pusher propeller"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_low.webp", "url": "https://www.uavsilm.eu/images/buteo_low.webp", "caption": "SILM Buteo from below"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_photo_perspective.webp", "url": "https://www.uavsilm.eu/images/buteo_photo_perspective.webp", "caption": "Printed SILM Buteo airframe seen from the front left, showing the tapered wing panels, top hatches, nose cone and V-tail"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/buteo_photo_top.webp", "url": "https://www.uavsilm.eu/images/buteo_photo_top.webp", "caption": "Printed SILM Buteo airframe seen from above, showing the wing panel joints, the two hatches and the V-tail"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/xflr5.jpg", "url": "https://www.uavsilm.eu/images/xflr5.jpg", "caption": "XFLR5 polars for UAV SILM at 20 m/s: CL vs CD, CL vs alpha, Cm vs alpha and CL/CD vs alpha"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_cp_iso.jpg", "url": "https://www.uavsilm.eu/images/cfd_cp_iso.jpg", "caption": "OpenFOAM surface pressure on UAV SILM at 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/layout_side.jpg", "url": "https://www.uavsilm.eu/images/layout_side.jpg", "caption": "Side view of the UAV SILM internal component layout with CG and neutral point"}]}]</script>
 </head>
 <body>
@@ -97,7 +97,6 @@
         <button class="v3d-activate" type="button" data-act="activate" hidden><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg>Tap to rotate the model</button>
         <button class="vbtn v3d-done" type="button" data-act="release" hidden>Done</button>
       </div>
-      <div class="hero-cap"><span>SILM Buteo, V6 CAD model: the wing 20 mm further aft and two top hatches, one for the battery and one for the avionics.</span></div>
 
 
       <div class="statgrid rv"><div><div class="v">1.4 m</div><div class="l">wingspan</div></div><div><div class="v">≈1.73 kg</div><div class="l">all-up mass, calculated</div></div><div><div class="v">~100 min</div><div class="l">target endurance</div></div><div><div class="v">&lt;$500</div><div class="l">target unit cost</div></div></div>
@@ -108,8 +107,7 @@
     <div class="wrap">
       <h2 class="rv">Why Buteo</h2>
       <div class="cards c3 rv"><div><div class="card-t">Stays up</div><div class="card-s">A 1.4 m MH32 wing (lift-to-drag about 14 for the full aircraft in CFD) and one 7000 mAh battery, aiming at about 100 minutes per flight.</div></div><div><div class="card-t">Flies itself</div><div class="card-s">ArduPilot flies the planned route from a hand launch to an automatic landing. There is no radio-control link at all.</div></div><div><div class="card-t">Secure link</div><div class="card-s">An encrypted 4G channel is planned for watching telemetry during a flight.</div></div><div><div class="card-t">Fix it in the field</div><div class="card-s">Printed in LW-PLA and PETG. Break a part, print another in a few hours; the nose cone screws off.</div></div><div><div class="card-t">No runway</div><div class="card-s">Throw it by hand, land on the belly. Two top hatches give access to the battery and the avionics.</div></div></div>
-      <div class="gallery mgal rv"><figure class="wide"><img class="zoom" src="images/perspective.jpg" alt="SILM Buteo perspective CAD render from above" width="1002" height="1403" loading="lazy" decoding="async"><figcaption class="cap-over">CAD render</figcaption></figure><figure><img class="zoom" src="images/buteo_side.webp" alt="SILM Buteo side view" width="1184" height="386" loading="lazy" decoding="async"><figcaption class="cap-over">Side</figcaption></figure><figure><img class="zoom" src="images/buteo_top.webp" alt="SILM Buteo top view" width="707" height="1177" loading="lazy" decoding="async"><figcaption class="cap-over">Top</figcaption></figure><figure><img class="zoom" src="images/buteo_rear.webp" alt="SILM Buteo from behind, showing the pusher propeller" width="1108" height="512" loading="lazy" decoding="async"><figcaption class="cap-over">Pusher propeller</figcaption></figure><figure><img class="zoom" src="images/buteo_low.webp" alt="SILM Buteo from below" width="1080" height="1193" loading="lazy" decoding="async"><figcaption class="cap-over">From below</figcaption></figure></div>
-      <p class="note rv">Studio renders of the V6 CAD. The propeller is a stand-in.</p>
+      <div class="gallery mgal rv"><figure class="wide"><img class="zoom" src="images/buteo_perspective_cut.webp" alt="SILM Buteo perspective CAD render from above" width="1002" height="1403" loading="lazy" decoding="async"><figcaption class="cap-over">CAD render</figcaption></figure><figure><img class="zoom" src="images/buteo_side.webp" alt="SILM Buteo side view" width="1184" height="386" loading="lazy" decoding="async"><figcaption class="cap-over">Side</figcaption></figure><figure><img class="zoom" src="images/buteo_top.webp" alt="SILM Buteo top view" width="707" height="1177" loading="lazy" decoding="async"><figcaption class="cap-over">Top</figcaption></figure><figure><img class="zoom" src="images/buteo_rear.webp" alt="SILM Buteo from behind, showing the pusher propeller" width="1108" height="512" loading="lazy" decoding="async"><figcaption class="cap-over">Pusher propeller</figcaption></figure><figure><img class="zoom" src="images/buteo_low.webp" alt="SILM Buteo from below" width="1080" height="1193" loading="lazy" decoding="async"><figcaption class="cap-over">From below</figcaption></figure></div>
     </div>
   </section>
 
@@ -121,11 +119,10 @@
         <figure style="background:#fff"><img class="zoom" src="images/buteo_photo_perspective.webp" alt="Printed SILM Buteo airframe seen from the front left, showing the tapered wing panels, top hatches, nose cone and V-tail" width="1263" height="862" loading="lazy" decoding="async"></figure>
         <figure style="background:#fff"><img class="zoom" src="images/buteo_photo_top.webp" alt="Printed SILM Buteo airframe seen from above, showing the wing panel joints, the two hatches and the V-tail" width="1179" height="700" loading="lazy" decoding="async"></figure>
       </div>
-      <p class="note rv">Photos of the printed V6 airframe, December 2026.</p>
     </div>
   </section>
 
-  <section class="s" id="design">
+  <section class="s lt" id="design">
     <div class="wrap">
       <h2 class="rv">What the design is calculated to do</h2>
       <p class="lead rv">Every number here comes from our analysis and hand calculation on the current geometry, not from flight tests. Treat them as design targets.</p>
@@ -133,19 +130,19 @@
         <div class="hovercard">
           <svg class="ic" viewBox="0 0 24 24"><path d="M2 12h4l2-7 4 14 2-7h4l2-4 2 4h2"/></svg>
           <div class="card-t">Performance</div>
-          <div class="hc-hint">Hover or tap</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Endurance target: about 100 min</li><li>Cruise L/D: about 22 at 3° (XFLR5, wing and tail), about 14 for the full aircraft in CFD</li><li>Stall speed: about 9.9 m/s level</li></ul></div></div>
         </div>
         <div class="hovercard">
           <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
           <div class="card-t">Stability</div>
-          <div class="hc-hint">Hover or tap</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Static margin: about 20% of MAC with the wing moved aft</li><li>Negative Cm slope, so statically stable</li><li>Trims at about 19 m/s with the ruddervators neutral</li></ul></div></div>
         </div>
         <div class="hovercard">
           <svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
           <div class="card-t">Autonomy and link</div>
-          <div class="hc-hint">Hover or tap</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>ArduPilot autopilot</li><li>Mission route planned on a map, flown as GPS waypoints</li><li>Encrypted 4G link concept</li></ul></div></div>
         </div>
       </div>
@@ -265,13 +262,12 @@
       </div>
       <div class="fcol">
         <div class="ftag">Contact</div>
-        <a href="#">team@uavsilm.example (placeholder)</a>
-        <a href="#">github.com/uav-silm (placeholder)</a>
-        <a href="#">Instagram (placeholder)</a>
+        <a href="mailto:uavsilm.team@gmail.com">uavsilm.team@gmail.com</a>
+        <a href="https://www.instagram.com/uavsilm/" rel="noopener">Instagram @uavsilm</a>
       </div>
     </div>
     <p class="fcol" lang="et" style="margin-top:26px; position:relative"><span style="font-size:13.5px; color:var(--faint)">Eesti keeles: UAV SILM on Gustav Adolfi Gümnaasiumi õpilaste Romet Salvador Lehari, Ludvig Janiski ja Karl-Robin Koppeli STEAM-projekt: käsitsi startivad, 3D-prinditud fikseeritud tiivaga mehitamata õhusõidukid (droonid) vaatluseks ja luureks.</span></p>
-    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 22 November 2026</span></div>
+    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 14 December 2026</span></div>
     <div class="privacy hb">
       <button class="reveal-btn" type="button">Privacy policy <span class="chev">↓</span></button>
       <div class="acc-wrap"><div class="acc-body">

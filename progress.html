@@ -28,7 +28,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261210d">
+<link rel="stylesheet" href="assets/site.css?v=20261214a">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Progress | UAV SILM student project", "url": "https://www.uavsilm.eu/progress.html", "description": "UAV SILM progress: lessons, interim report, design log and timeline.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "url": "https://www.uavsilm.eu/images/og-uav-silm.jpg"}, "image": []}]</script>
 </head>
 <body class="proj">
@@ -76,10 +76,10 @@
   <a href="#timeline" tabindex="-1"><span>Timeline</span><i></i></a>
 </nav>
 <main id="main">
-<div class="pband"><div class="wrap"><div class="pband-t">Student project</div><p>What we learnt, the interim report, the design log and the timeline.</p></div></div>
+<div class="pband"><div class="wrap"><div class="pband-t">Student project</div></div></div>
 
 
-  <section class="s" id="learnt">
+  <section class="s lt" id="learnt">
     <div class="wrap">
       <h2 class="rv">What we learnt, and what went wrong</h2>
       <p class="lead rv">The analysis caught several problems before anything was printed, while they were still cheap to fix. These are the lessons we are taking into the build, and the troubles that taught them.</p>
@@ -122,7 +122,6 @@
           </ul>
         </div>
       </div>
-      <div class="next"><a href="#progress">Next: <b>Progress report</b><svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </section>
 
@@ -260,14 +259,14 @@
         <div class="panel" role="tabpanel">
           <p>Our first interim report (23 September) recorded where the project stood before this period.</p>
           <div class="cards c2" style="margin-top:20px">
-            <div class="hovercard"><div class="card-k" style="color:var(--cyan)">Done by 23 Sep</div><div class="hc-hint">Hover or tap for detail</div><div class="hc-wrap"><div class="hc-panel"><ul>
+            <div class="hovercard"><div class="card-k" style="color:var(--cyan)">Done by 23 Sep</div><div class="hc-wrap"><div class="hc-panel"><ul>
               <li>CFD analysis in XFLR5 (VLM1 and VLM2); MH32 airfoil selected over RG15 and SD7037.</li>
               <li>Full-aircraft geometry set: 1.40 m span, 0.263 m² wing, aspect ratio 7.46, high wing and V-tail.</li>
               <li>Mass and CG modelling: centre of gravity 0.335 m, static margin 18.5% at 1.58 to 1.60 kg.</li>
               <li>Aileron and ruddervator response evaluated.</li>
               <li>Electronics selected and sourcing links collected; cost target under $500.</li>
             </ul></div></div></div>
-            <div class="hovercard"><div class="card-k" style="color:var(--amber)">Planned next, 23 Sep</div><div class="hc-hint">Hover or tap for detail</div><div class="hc-wrap"><div class="hc-panel"><ul>
+            <div class="hovercard"><div class="card-k" style="color:var(--amber)">Planned next, 23 Sep</div><div class="hc-wrap"><div class="hc-panel"><ul>
               <li>Finalise V-tail geometry and construction details. <b style="color:var(--cyan)">Done</b></li>
               <li>Order and receive components. <b style="color:var(--cyan)">Primary set done</b></li>
               <li>3D-print the airframe and wing. <b style="color:var(--amber)">Moved to November</b></li>
@@ -277,7 +276,6 @@
           </div>
         </div>
       </div>
-      <div class="next"><a href="#log">Next: <b>Design log</b><svg class="ic-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </section>
 
@@ -289,7 +287,7 @@
     </div>
   </section>
 
-  <section class="s" id="timeline">
+  <section class="s lt" id="timeline">
     <div class="wrap">
       <h2 class="rv">Timeline, revised 2 November</h2>
       <p class="lead rv">Five stages working back from the presentation on 8 December 2026. Struck-through dates are the original plan from September.</p>
@@ -297,32 +295,32 @@
         <div class="step done rv"><div class="num">01</div><div class="step-body hovercard">
           <div class="meta"><span class="tag ok">Done</span><span class="date"><s>to 5 Oct</s><b>aerodynamics done; detail CAD to 18 Nov</b></span></div>
           <h3>Design and analysis</h3>
-          <div class="hc-hint">Hover or tap for detail</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Airfoil selection and XFLR5 analysis of the full aircraft</li><li>OpenFOAM airframe CFD, then a second run with the wing moved 20 mm aft (3 Nov)</li><li>CG from the 3D model and internal layout fit check (3 Nov)</li><li>Full-aircraft CAD assembly V4; part models continue</li>
 <li>SILM Monedula V11: parametric FreeCAD airframe, CFD-checked 14 % static margin, 69 print-ready parts (17 Nov)</li><li>SILM Monedula V11b and its 3D model (18 Nov)</li></ul></div></div>
         </div></div>
         <div class="step now rv"><div class="num">02</div><div class="step-body hovercard">
           <div class="meta"><span class="tag late">Partly done</span><span class="date"><s>6 to 19 Oct</s><b>primary 20 Oct; secondary 4 Nov</b></span></div>
           <h3>Procurement</h3>
-          <div class="hc-hint">Hover or tap for detail</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Primary electronics received 20 Oct</li><li>Secondary order (servos, inserts, filament, carbon tubes, connectors) on 4 Nov</li></ul></div></div>
         </div></div>
         <div class="step now rv"><div class="num">03</div><div class="step-body hovercard">
           <div class="meta"><span class="tag late">In progress</span><span class="date"><s>20 Oct to 9 Nov</s><b>5 to 30 Nov</b></span></div>
           <h3>Build</h3>
-          <div class="hc-hint">Hover or tap for detail</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>LW-PLA settings 5 to 10 Nov, PETG settings 13 to 16 Nov</li><li>Printing the fuselage and wing sections; joining with rivets, bolts and gaskets</li><li>PETG trays for the battery and electronics</li><li>Electronics circuit finished by 30 Nov</li><li>Encrypted 4G link added after the core system works</li></ul></div></div>
         </div></div>
         <div class="step rv"><div class="num">04</div><div class="step-body hovercard">
           <div class="meta"><span class="tag next">Ahead</span><span class="date"><s>10 to 27 Nov</s><b>14 Nov to 7 Dec</b></span></div>
           <h3>Testing</h3>
-          <div class="hc-hint">Hover or tap for detail</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Static thrust test 14 Nov (24 Nov at the latest)</li><li>Weighing the printed parts and checking the CG</li><li>Ground tests of control surfaces, link and failsafe after 30 Nov</li><li>First hand-launch as a stretch goal before 8 Dec</li><li>Endurance and range validation after the presentation</li></ul></div></div>
         </div></div>
         <div class="step rv"><div class="num">05</div><div class="step-body hovercard">
           <div class="meta"><span class="tag ok">On track</span><span class="date"><b>28 Nov to 8 Dec</b></span></div>
           <h3>Presentation and documentation</h3>
-          <div class="hc-hint">Hover or tap for detail</div>
+          
           <div class="hc-wrap"><div class="hc-panel"><ul><li>Results summary and final website update</li><li>Presentation day: 8 December 2026</li></ul></div></div>
         </div></div>
       </div>
@@ -370,13 +368,12 @@
       </div>
       <div class="fcol">
         <div class="ftag">Contact</div>
-        <a href="#">team@uavsilm.example (placeholder)</a>
-        <a href="#">github.com/uav-silm (placeholder)</a>
-        <a href="#">Instagram (placeholder)</a>
+        <a href="mailto:uavsilm.team@gmail.com">uavsilm.team@gmail.com</a>
+        <a href="https://www.instagram.com/uavsilm/" rel="noopener">Instagram @uavsilm</a>
       </div>
     </div>
     <p class="fcol" lang="et" style="margin-top:26px; position:relative"><span style="font-size:13.5px; color:var(--faint)">Eesti keeles: UAV SILM on Gustav Adolfi Gümnaasiumi õpilaste Romet Salvador Lehari, Ludvig Janiski ja Karl-Robin Koppeli STEAM-projekt: käsitsi startivad, 3D-prinditud fikseeritud tiivaga mehitamata õhusõidukid (droonid) vaatluseks ja luureks.</span></p>
-    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 22 November 2026</span></div>
+    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 14 December 2026</span></div>
     <div class="privacy hb">
       <button class="reveal-btn" type="button">Privacy policy <span class="chev">↓</span></button>
       <div class="acc-wrap"><div class="acc-body">

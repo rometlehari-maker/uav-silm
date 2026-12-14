@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="assets/silm3d.js">
-<link rel="stylesheet" href="assets/site.css?v=20261210d">
+<link rel="stylesheet" href="assets/site.css?v=20261214a">
 <script type="application/ld+json" id="ld-images">[{"@context": "https://schema.org", "@type": "WebPage", "name": "SILM Buteo aerodynamics | UAV SILM", "url": "https://www.uavsilm.eu/buteo-aerodynamics.html", "description": "OpenFOAM CFD of SILM Buteo: airflow and surface pressure on the full aircraft in 3D, lift, drag and stability.", "isPartOf": {"@type": "WebSite", "name": "UAV SILM", "url": "https://www.uavsilm.eu/"}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/og-uav-silm.jpg", "url": "https://www.uavsilm.eu/images/og-uav-silm.jpg"}, "image": [{"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_cp_iso.jpg", "url": "https://www.uavsilm.eu/images/cfd_cp_iso.jpg", "caption": "UAV SILM OpenFOAM CFD: surface pressure coefficient on the full aircraft at 3 degrees angle of attack"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_wingaft.jpg", "url": "https://www.uavsilm.eu/images/cfd_wingaft.jpg", "caption": "Two charts: pitching moment against angle of attack for the original and the moved wing, and trim speed against centre of gravity position"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_polars.jpg", "url": "https://www.uavsilm.eu/images/cfd_polars.jpg", "caption": "UAV SILM lift curve, drag polar, lift-to-drag ratio and pitching moment from OpenFOAM compared with XFLR5"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_cp_top.jpg", "url": "https://www.uavsilm.eu/images/cfd_cp_top.jpg", "caption": "UAV SILM CFD top view surface pressure at 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_sec_cp.jpg", "url": "https://www.uavsilm.eu/images/cfd_sec_cp.jpg", "caption": "Pressure coefficient around the MH32 wing section at mid-span, 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_sec_vel.jpg", "url": "https://www.uavsilm.eu/images/cfd_sec_vel.jpg", "caption": "Velocity field around the wing section at mid-span, 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_centre.jpg", "url": "https://www.uavsilm.eu/images/cfd_centre.jpg", "caption": "Velocity on the aircraft centreline around the fuselage, 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_stream.jpg", "url": "https://www.uavsilm.eu/images/cfd_stream.jpg", "caption": "Streamlines over the UAV SILM wing and fuselage, coloured by velocity, 3 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_tip.jpg", "url": "https://www.uavsilm.eu/images/cfd_tip.jpg", "caption": "Wing-tip vortex streamlines on UAV SILM at 6 degrees"}, {"@type": "ImageObject", "contentUrl": "https://www.uavsilm.eu/images/cfd_wake.jpg", "url": "https://www.uavsilm.eu/images/cfd_wake.jpg", "caption": "Streamwise vorticity in the wake plane behind UAV SILM at 3 degrees"}]}]</script>
 </head>
 <body>
@@ -133,9 +133,9 @@
           </table></div>
           <figure style="margin-top:22px"><img class="zoom" src="images/cfd_polars.jpg" alt="UAV SILM lift curve, drag polar, lift-to-drag ratio and pitching moment from OpenFOAM compared with XFLR5" data-cap="OpenFOAM (blue) against XFLR5 (amber): lift, drag polar, L/D and pitching moment." width="1600" height="400" loading="lazy" decoding="async"><figcaption>OpenFOAM (blue) against XFLR5 (amber). Click to enlarge.</figcaption></figure>
           <div class="cards c3" style="margin-top:22px">
-            <div class="hovercard"><div class="card-k">Lift</div><div class="card-t">Matches XFLR5</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>Within 5% at 0° and 3°. The lift slope is 0.089 per degree, so the wing and tail sizing from XFLR5 holds up in full 3D flow.</p></div></div></div>
-            <div class="hovercard"><div class="card-k">Stability</div><div class="card-t">Stable, but not enough</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>The pitching moment falls as angle of attack rises, so the aircraft returns to trim after a disturbance. But the neutral point came out at 363.6 mm, further forward than XFLR5 predicted, so the balance needed more care. See Wing moved aft.</p></div></div></div>
-            <div class="hovercard"><div class="card-k">Drag</div><div class="card-t">Higher than XFLR5</div><div class="hc-hint">Hover or tap</div><div class="hc-wrap"><div class="hc-panel"><p>XFLR5 models only the wing and tail with some laminar flow. The CFD adds the fuselage, nose and tail boom and treats the boundary layer as fully turbulent, which overestimates friction. The real value likely lies between the two; flight tests will tell.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Matches XFLR5</div><div class="hc-wrap"><div class="hc-panel"><p>Within 5% at 0° and 3°. The lift slope is 0.089 per degree, so the wing and tail sizing from XFLR5 holds up in full 3D flow.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Stable, but not enough</div><div class="hc-wrap"><div class="hc-panel"><p>The pitching moment falls as angle of attack rises, so the aircraft returns to trim after a disturbance. But the neutral point came out at 363.6 mm, further forward than XFLR5 predicted, so the balance needed more care. See Wing moved aft.</p></div></div></div>
+            <div class="hovercard"><div class="card-t">Higher than XFLR5</div><div class="hc-wrap"><div class="hc-panel"><p>XFLR5 models only the wing and tail with some laminar flow. The CFD adds the fuselage, nose and tail boom and treats the boundary layer as fully turbulent, which overestimates friction. The real value likely lies between the two; flight tests will tell.</p></div></div></div>
           </div>
         </div>
         <div class="panel" role="tabpanel">
@@ -217,13 +217,12 @@
       </div>
       <div class="fcol">
         <div class="ftag">Contact</div>
-        <a href="#">team@uavsilm.example (placeholder)</a>
-        <a href="#">github.com/uav-silm (placeholder)</a>
-        <a href="#">Instagram (placeholder)</a>
+        <a href="mailto:uavsilm.team@gmail.com">uavsilm.team@gmail.com</a>
+        <a href="https://www.instagram.com/uavsilm/" rel="noopener">Instagram @uavsilm</a>
       </div>
     </div>
     <p class="fcol" lang="et" style="margin-top:26px; position:relative"><span style="font-size:13.5px; color:var(--faint)">Eesti keeles: UAV SILM on Gustav Adolfi Gümnaasiumi õpilaste Romet Salvador Lehari, Ludvig Janiski ja Karl-Robin Koppeli STEAM-projekt: käsitsi startivad, 3D-prinditud fikseeritud tiivaga mehitamata õhusõidukid (droonid) vaatluseks ja luureks.</span></p>
-    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 22 November 2026</span></div>
+    <div class="fbottom"><span>UAV SILM, student STEAM project in development</span><span>Last updated 14 December 2026</span></div>
     <div class="privacy hb">
       <button class="reveal-btn" type="button">Privacy policy <span class="chev">↓</span></button>
       <div class="acc-wrap"><div class="acc-body">
