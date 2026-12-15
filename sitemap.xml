@@ -1,27 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.uavsilm.eu/buteo-aerodynamics.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_cp_iso.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_wingaft.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_polars.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_cp_top.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_sec_cp.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_sec_vel.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_centre.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_stream.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_tip.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_wake.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.uavsilm.eu/buteo-layout.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <image:image><image:loc>https://www.uavsilm.eu/images/layout_side.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cg_moments.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/layout_servos_aft.jpg</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://www.uavsilm.eu/buteo.html</loc>
     <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://www.uavsilm.eu/images/render_top.jpg</image:loc></image:image>
@@ -32,30 +11,12 @@
     <image:image><image:loc>https://www.uavsilm.eu/images/buteo_low.webp</image:loc></image:image>
     <image:image><image:loc>https://www.uavsilm.eu/images/buteo_photo_perspective.webp</image:loc></image:image>
     <image:image><image:loc>https://www.uavsilm.eu/images/buteo_photo_top.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/xflr5.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/cfd_cp_iso.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/layout_side.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.uavsilm.eu/</loc>
     <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://www.uavsilm.eu/images/buteo_card_cutout.webp</image:loc></image:image>
     <image:image><image:loc>https://www.uavsilm.eu/images/monedula_window.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.uavsilm.eu/monedula-aerodynamics.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cfd_iso.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cfd_top.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cfd_bottom.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cfd_slice.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.uavsilm.eu/monedula-layout.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cutaway.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_exploded.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_top.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.uavsilm.eu/monedula.html</loc>
@@ -66,7 +27,5 @@
     <image:image><image:loc>https://www.uavsilm.eu/images/monedula_top.webp</image:loc></image:image>
     <image:image><image:loc>https://www.uavsilm.eu/images/monedula_rear.webp</image:loc></image:image>
     <image:image><image:loc>https://www.uavsilm.eu/images/monedula_exploded.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cfd_iso.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.uavsilm.eu/images/monedula_cutaway.webp</image:loc></image:image>
   </url>
 </urlset>
